@@ -2,6 +2,7 @@
 title: "Puppy Crying in the Crate at Night: What It Means and What to Do"
 seo_title: "Puppy Crying in Crate at Night? 9 Steps That Actually Help"
 slug: puppy-crying-in-crate-at-night
+image: /static/img/posts/puppy-crying-in-crate-at-night-cover.png
 description: Why puppies cry in the crate at night, how to tell a potty need from loneliness, and a step-by-step plan to get your puppy sleeping quietly.
 category: crate-training
 keyword: puppy crying in crate

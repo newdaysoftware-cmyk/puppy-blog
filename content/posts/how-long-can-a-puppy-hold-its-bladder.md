@@ -2,6 +2,7 @@
 title: "How Long Can a Puppy Hold Its Bladder? Chart by Age"
 seo_title: "How Long Can a Puppy Hold Its Bladder? (Age-by-Age Chart)"
 slug: how-long-can-a-puppy-hold-its-bladder
+image: /static/img/posts/how-long-can-a-puppy-hold-its-bladder-cover.png
 description: How long puppies can hold their pee at each age, during the day and overnight, with a simple chart, the one-hour-per-month rule and its limits.
 category: potty-training
 keyword: how long can a puppy hold its bladder
@@ -58,6 +59,9 @@ Two important caveats:
 | 6 months+ | Every 4–6 hours | Through the night for most | No |
 
 Every puppy is different. Breed size, activity level, diet and how far potty training has progressed all shift these numbers. Use the chart as a starting point and adjust based on what your puppy actually does.
+
+![Bar chart: how many hours a resting or sleeping puppy can usually hold its bladder, from 1–3 hours at 8–10 weeks to most of the night after 6 months](/static/img/posts/how-long-can-a-puppy-hold-its-bladder-chart.svg)
+*Approximate limits while resting or asleep. Plan potty breaks well below these.*
 
 ## Why awake puppies need to go far more often
 

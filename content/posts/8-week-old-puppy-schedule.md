@@ -2,6 +2,7 @@
 title: "8-Week-Old Puppy Schedule: A Realistic Day and Night Plan"
 seo_title: "8 Week Old Puppy Schedule (Sample Day + Night Routine)"
 slug: 8-week-old-puppy-schedule
+image: /static/img/posts/8-week-old-puppy-schedule-cover.png
 description: A practical 8-week-old puppy schedule with sample times for potty breaks, meals, naps, play and night wake-ups — plus how to adjust it for work days.
 category: puppy-schedules
 keyword: 8 week old puppy schedule

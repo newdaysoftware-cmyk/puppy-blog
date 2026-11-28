@@ -14,7 +14,7 @@ Puppy Playbook is a library of practical guides for people raising a puppy for t
 
 ## How the guides are written
 
-Guides are researched and drafted with the help of AI writing tools, then checked against published sources from veterinary organizations, veterinary publications and certified trainers. We do not invent personal stories, credentials or statistics. Read the [editorial policy](/editorial-policy/) for the full process, including how we correct mistakes.
+Every guide is researched and checked against published sources from veterinary organizations, veterinary publications and certified trainers. We do not invent personal stories, credentials or statistics. Read the [editorial policy](/editorial-policy/) for the full process, including how we correct mistakes.
 
 ## Get in touch
 

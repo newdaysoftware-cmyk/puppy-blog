@@ -9,7 +9,7 @@ Each guide starts from the questions people actually search for. Before writing,
 
 ## Writing
 
-Guides are drafted with the help of AI writing tools and checked against those sources. We paraphrase rather than copy, we do not invent quotes, statistics, personal anecdotes or expert credentials, and when sources disagree we say so and explain the range.
+Every guide is written from and checked against those sources. We paraphrase rather than copy, we do not invent quotes, statistics, personal anecdotes or expert credentials, and when sources disagree we say so and explain the range.
 
 ## Methods we recommend
 

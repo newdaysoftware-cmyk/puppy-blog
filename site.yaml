@@ -9,3 +9,8 @@ custom_domain: ivandorian.com
 contact_email: ""                     # shown on the contact page when set
 adsense_client: ""                    # e.g. ca-pub-1234567890; ads script only loads when set
 google_site_verification: ""          # Search Console HTML-tag token
+brand:   # colors used by tools/make_images.py for cover images
+  bg: "#EEF4F1"
+  primary: "#17706A"
+  accent: "#DDEB55"
+  ink: "#1E2B38"

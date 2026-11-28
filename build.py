@@ -100,6 +100,8 @@ def main():
                  path=f"/{meta['category']}/{meta['slug']}/",
                  cat=cat_by_slug[meta["category"]], faq=meta.get("faq") or [],
                  sources=meta.get("sources") or [])
+        if p.get("image") and not (ROOT / p["image"].lstrip("/")).exists():  # post images
+            errors.append(f"{f.name}: image not found {p['image']}")
         p["faq_schema"] = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": i["q"], "acceptedAnswer": {"@type": "Answer", "text": i["a"]}}
             for i in p["faq"]]}
@@ -154,7 +156,7 @@ def main():
     for c in active_cats:
         write(c["path"], "category.html", cat=c)
     for p in posts:
-        write(p["path"], "post.html", post=p)
+        write(p["path"], "post.html", post=p, og_image=p.get("image"))
     for pg in pages:
         write(pg["path"], "page.html", page=pg)
     write("/404.html", "404.html", posts=posts[:4])
@@ -190,7 +192,7 @@ def main():
     # ---------- internal link check ----------
     valid = set(written) | {"/sitemap.xml", "/feed.xml", "/robots.txt"}
     for path, doc in written.items():
-        for href in re.findall(r'href="([^"#?]+)', doc):
+        for href in re.findall(r'(?:href|src)="([^"#?]+)', doc):
             if href.startswith(("http", "mailto:", "//")):
                 continue
             h = href[len(base_path):] if base_path and href.startswith(base_path) else href

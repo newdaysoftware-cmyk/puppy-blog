@@ -9,7 +9,7 @@
   "mainEntityOfPage":abs_url(post.path),"wordCount":post.words,
   "author":{"@type":"Organization","name":site.name + " editorial team","url":abs_url('/about/')},
   "publisher":{"@type":"Organization","name":site.name,"logo":{"@type":"ImageObject","url":abs_url('/static/img/favicon.svg')}},
-  "image":abs_url('/static/img/og-default.png')
+  "image":abs_url(post.image or '/static/img/og-default.png')
 } | tojson_safe | safe }}</script>
 <script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
   {"@type":"ListItem","position":1,"name":"Home","item":abs_url('/')},

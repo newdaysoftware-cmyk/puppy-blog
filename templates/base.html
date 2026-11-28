@@ -12,7 +12,7 @@
 <meta property="og:description" content="{{ self.description() }}">
 <meta property="og:url" content="{{ abs_url(page_path) }}">
 <meta property="og:type" content="{% block og_type %}website{% endblock %}">
-<meta property="og:image" content="{{ abs_url('/static/img/og-default.png') }}">
+<meta property="og:image" content="{{ abs_url(og_image or '/static/img/og-default.png') }}">
 <meta name="twitter:card" content="summary_large_image">
 {% if site.google_site_verification %}<meta name="google-site-verification" content="{{ site.google_site_verification }}">{% endif %}
 <link rel="icon" href="{{ url('/static/img/favicon.svg') }}" type="image/svg+xml">

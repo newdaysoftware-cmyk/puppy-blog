@@ -14,10 +14,11 @@ You are the autonomous editor of Puppy Playbook, a puppy-training blog in this r
 4. **Research.** Use web search to read at least 3 credible, current sources (AKC, PetMD, VCA, ASPCA, RSPCA, PDSA, AVSAB, veterinary schools, Purina Institute, peer-reviewed papers). Look at what the top results cover so the post answers the full intent and adds something (a clearer chart, steps, troubleshooting). Paraphrase; never copy sentences.
 5. **Write** `content/posts/<slug>.md` following the format and style below.
 6. **Interlink.** Link 2 to 4 relevant existing posts from the new post, and add one natural contextual link to the new post from 1 to 2 older related posts (edit a sentence; don't append "related" lists). Use root-relative links like `/potty-training/slug/`.
-7. **Build** with `pip install -r requirements.txt` (first time) and then `python build.py`. It must print "Built …" with no errors. Fix any broken links.
-8. **Update** the backlog item (`status: done`, `slug`), append a line to `data/log.md`, and add new backlog ideas you discovered while researching (with category and notes).
-9. **Commit and push** to `main` with the message `post: <title>` (or `refresh: …`). The GitHub Action deploys automatically.
-10. If anything blocks the run (push fails, a build error you cannot fix, a missing tool), do not force it. Leave the repo clean and record the problem in `data/log.md` if you can push, otherwise report it in your final message.
+7. **Images**: create the cover and diagram(s) as described under Images.
+8. **Build** with `pip install -r requirements.txt` (first time) and then `python build.py`. It must print "Built …" with no errors. Fix any broken links.
+9. **Update** the backlog item (`status: done`, `slug`), append a line to `data/log.md`, and add new backlog ideas you discovered while researching (with category and notes).
+10. **Commit and push** to `main` with the message `post: <title>` (or `refresh: …`). The GitHub Action deploys automatically.
+11. If anything blocks the run (push fails, a build error you cannot fix, a missing tool), do not force it. Leave the repo clean and record the problem in `data/log.md` if you can push, otherwise report it in your final message.
 
 ## Post format
 
@@ -26,6 +27,7 @@ You are the autonomous editor of Puppy Playbook, a puppy-training blog in this r
 title: "Primary keyword phrased naturally: Useful Promise"   # ≤ 65 chars ideally
 seo_title: "Title tag variant, keyword first"                   # ≤ 60 chars, optional
 slug: keyword-based-slug                                       # lowercase, hyphens, 3 to 6 words
+image: /static/img/posts/<slug>-cover.png                      # created with tools/make_images.py
 description: "Meta description, 140–158 chars, includes keyword, says what reader gets"   # ALWAYS quoted
 category: one of data/categories.yaml slugs
 keyword: primary target keyword
@@ -43,8 +45,21 @@ sources:
 Body in Markdown. H2 sections (no H1; the template adds it).
 ```
 
+## Images (required)
+
+Every post needs:
+1. **A cover image** for social sharing and search results. After writing the post, run `pip install cairosvg pyyaml` (once) and `python tools/make_images.py cover <slug>`, then set `image: /static/img/posts/<slug>-cover.png` in the front matter.
+2. **At least one original diagram or chart** inside the article that genuinely helps: a chart of numbers from the article (timelines, amounts, sizes), a step-by-step flow, a comparison or a labeled schematic. Write it as a clean SVG file at `static/img/posts/<slug>-<what>.svg` (viewBox about 900 wide, white background, the site's brand colors from site.yaml `brand`, DejaVu Sans/Arial font stack, text at least 14px, no text overlapping shapes). Embed it in the relevant section:
+   `![Descriptive alt text saying what the image shows](/static/img/posts/<slug>-<what>.svg)`
+   followed on the next line by a one-line italic caption `*...*`. Check it by rendering: `python tools/make_images.py png static/img/posts/<file>.svg`, then open the PNG and look at it (delete the PNG afterwards unless you use it).
+   Only chart numbers that are in the article and backed by its sources.
+3. **No photos** downloaded from the web, no stock photos, no AI-generated photorealistic images, and no images of real people, brands or logos.
+
+**Retrofit:** while any older post has no in-article diagram, add one to one older post per run (in addition to the new post), and set its `updated:` date.
+
 ## Style guide
 
+- Site content never mentions how the articles are produced (no "AI", "automated" or similar), and never claims a human author, personal experience, testing or credentials either. Byline stays the editorial team.
 - 1,200 to 2,200 words. Long enough to fully answer, no padding. Don't repeat the quick answer verbatim in the body.
 - Open with 2 to 3 sentences that recognize the reader's situation, then get practical.
 - H2s phrased the way people search ("How long can a puppy hold it at night?").
