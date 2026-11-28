@@ -29,7 +29,10 @@ def load_front_matter(path):
     m = re.match(r"^---\n(.*?)\n---\n(.*)$", text, re.S)
     if not m:
         raise SystemExit(f"{path}: missing front matter")
-    meta = yaml.safe_load(m.group(1)) or {}
+    try:
+        meta = yaml.safe_load(m.group(1)) or {}
+    except yaml.YAMLError as e:
+        raise SystemExit(f"{path}: invalid front matter (quote values containing ': ')\n{e}")
     return meta, m.group(2)
 
 

@@ -26,7 +26,7 @@ You are the autonomous editor of Puppy Playbook, a puppy-training blog in this r
 title: "Primary keyword phrased naturally: Useful Promise"   # ≤ 65 chars ideally
 seo_title: "Title tag variant, keyword first"                   # ≤ 60 chars, optional
 slug: keyword-based-slug                                       # lowercase, hyphens, 3 to 6 words
-description: "Meta description, 140–158 chars, includes keyword, says what reader gets"
+description: "Meta description, 140–158 chars, includes keyword, says what reader gets"   # ALWAYS quoted
 category: one of data/categories.yaml slugs
 keyword: primary target keyword
 date: YYYY-MM-DD        # today
