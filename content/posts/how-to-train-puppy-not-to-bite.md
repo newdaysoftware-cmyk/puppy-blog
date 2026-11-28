@@ -2,6 +2,7 @@
 title: "How to Train Your Puppy Not to Bite: A Calm, Step-by-Step Plan"
 seo_title: "How to Train Your Puppy Not to Bite (7 Steps That Work)"
 slug: how-to-train-puppy-not-to-bite
+image: /static/img/posts/how-to-train-puppy-not-to-bite-cover.png
 description: "How to train your puppy not to bite: why puppies mouth, how to teach a soft mouth, a 7-step redirection plan, what to avoid and when to get help."
 category: biting-chewing
 keyword: how to train your puppy not to bite
@@ -72,6 +73,9 @@ Work through these together. Each step makes the others work better.
 Expect progress over a few weeks, not a few days. Some puppies back off in one session and come at you teeth first in the next. That's normal; keep going.
 
 ## What should you do in the moment your puppy bites?
+
+![Flowchart: when puppy teeth touch skin, freeze, offer a moving toy, keep playing if the puppy takes it, otherwise step away for 20 to 30 seconds and come back with a toy, or give a potty break and nap if the puppy is frantic](/static/img/posts/how-to-train-puppy-not-to-bite-flow.svg)
+*The same calm loop, repeated every time, is what teaches a puppy that toys are for biting and people are not.*
 
 Here is a quick decision guide for the situations owners ask about most.
 

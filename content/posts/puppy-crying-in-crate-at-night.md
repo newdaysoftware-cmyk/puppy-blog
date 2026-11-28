@@ -7,6 +7,7 @@ description: Why puppies cry in the crate at night, how to tell a potty need fro
 category: crate-training
 keyword: puppy crying in crate
 date: 2026-11-28
+updated: 2026-11-28
 quick_answer: "Most puppies cry in the crate at night because they need to pee, feel alone in a new place, or were not tired enough. Put the crate beside your bed, do a calm potty break right before bed and when they wake, keep night trips boring, and practice short, happy crate sessions in the daytime. Most puppies settle within one to two weeks."
 faq:
   - q: Should I ignore my puppy crying in the crate at night?
@@ -90,6 +91,9 @@ It's not always obvious, but a few clues help:
 | It has been longer than they can usually hold it | They were out within the last hour or so |
 
 When in doubt with a very young puppy, take them out. An accident in the crate is worse for training than a quick, boring trip outside.
+
+![Flowchart: if a crying puppy woke after a few hours of sleep, take them on a quiet potty trip and straight back to the crate; if they cried as you left, stay close and calm, don't let them out to play, and practice crate time during the day](/static/img/posts/puppy-crying-in-crate-at-night-flow.svg)
+*A quick way to decide between a potty trip and calm reassurance at 2 a.m.*
 
 ## What not to do
 

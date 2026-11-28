@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-label="What to do when puppy teeth touch skin">
+<rect width="900" height="560" fill="#fff"/>
+<defs><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#55626F"/></marker></defs>
+<text x="30" y="46" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="bold" fill="#1E2B38">When puppy teeth touch skin: what to do</text>
+<rect x="300" y="75" width="300" height="60" rx="10" fill="#17706A" stroke="#17706A" stroke-width="2"/>
+<text x="450.0" y="100.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">1. Freeze and go quiet</text>
+<text x="450.0" y="122.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16"  fill="#fff" text-anchor="middle">Keep your hands still</text>
+<line x1="450" y1="135" x2="450" y2="170" stroke="#55626F" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="300" y="172" width="300" height="60" rx="10" fill="#17706A" stroke="#17706A" stroke-width="2"/>
+<text x="450.0" y="197.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">2. Offer a toy</text>
+<text x="450.0" y="219.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16"  fill="#fff" text-anchor="middle">Make it move along the floor</text>
+<line x1="450" y1="232" x2="450" y2="272" stroke="#55626F" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="325" y="274" width="250" height="56" rx="10" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<text x="450.0" y="297.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16"  fill="#1E2B38" text-anchor="middle">Does your puppy</text>
+<text x="450.0" y="319.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16"  fill="#1E2B38" text-anchor="middle">bite the toy instead?</text>
+<line x1="575" y1="302" x2="640" y2="302" stroke="#55626F" stroke-width="2" marker-end="url(#ar)"/>
+<text x="590" y="292" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#55626F">Yes</text>
+<rect x="642" y="265" width="228" height="74" rx="10" fill="#DDEB55" stroke="#17706A" stroke-width="2"/>
+<text x="756.0" y="286.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16"  fill="#1E2B38" text-anchor="middle">Keep playing</text>
+<text x="756.0" y="308.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16"  fill="#1E2B38" text-anchor="middle">Praise and reward</text>
+<text x="756.0" y="330.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16"  fill="#1E2B38" text-anchor="middle">the gentle choice</text>
+<line x1="450" y1="330" x2="450" y2="370" stroke="#55626F" stroke-width="2" marker-end="url(#ar)"/>
+<text x="460" y="356" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#55626F">No, bites you again</text>
+<rect x="300" y="372" width="300" height="60" rx="10" fill="#17706A" stroke="#17706A" stroke-width="2"/>
+<text x="450.0" y="397.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">3. Step away 20 to 30 seconds</text>
+<text x="450.0" y="419.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16"  fill="#fff" text-anchor="middle">behind a gate or door</text>
+<line x1="450" y1="432" x2="450" y2="462" stroke="#55626F" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="300" y="464" width="300" height="60" rx="10" fill="#17706A" stroke="#17706A" stroke-width="2"/>
+<text x="450.0" y="489.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">4. Come back with a toy</text>
+<text x="450.0" y="511.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16"  fill="#fff" text-anchor="middle">Still frantic? Potty, then a nap</text>
+<path d="M300,494 L230,494 L230,202 L296,202" fill="none" stroke="#55626F" stroke-width="2" marker-end="url(#ar)"/>
+<text x="40" y="350" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F">Repeat calmly.</text>
+<text x="40" y="370" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F">Progress comes</text>
+<text x="40" y="390" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F">over weeks.</text>
+<text x="30" y="548" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55626F">No shouting, tapping or holding the mouth shut. Biting people ends the fun; biting toys keeps it going.</text>
+</svg>

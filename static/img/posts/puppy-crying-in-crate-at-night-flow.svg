@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-label="Puppy crying in the crate at night: potty need or protest?">
+<rect width="900" height="500" fill="#fff"/>
+<defs><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#55626F"/></marker></defs>
+<text x="30" y="46" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="bold" fill="#1E2B38">Crying in the crate at night: what to do</text>
+<rect x="275" y="75" width="350" height="66" rx="10" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<text x="450.0" y="103.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16"  fill="#1E2B38" text-anchor="middle">Your puppy is crying</text>
+<text x="450.0" y="125.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16"  fill="#1E2B38" text-anchor="middle">Did they wake after a few hours of sleep?</text>
+<path d="M275,108 L170,108 L170,176" fill="none" stroke="#55626F" stroke-width="2" marker-end="url(#ar)"/>
+<text x="200" y="98" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#55626F">Yes</text>
+<path d="M625,108 L730,108 L730,176" fill="none" stroke="#55626F" stroke-width="2" marker-end="url(#ar)"/>
+<text x="640" y="98" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#55626F">No, cried as you left</text>
+<rect x="30" y="180" width="280" height="96" rx="10" fill="#17706A" stroke="#17706A" stroke-width="2"/>
+<text x="170.0" y="212.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">Likely needs to go potty</text>
+<text x="170.0" y="234.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16"  fill="#fff" text-anchor="middle">Quiet trip outside on leash,</text>
+<text x="170.0" y="256.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16"  fill="#fff" text-anchor="middle">lights low, no play</text>
+<rect x="590" y="180" width="280" height="96" rx="10" fill="#17706A" stroke="#17706A" stroke-width="2"/>
+<text x="730.0" y="212.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">Likely protest or loneliness</text>
+<text x="730.0" y="234.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16"  fill="#fff" text-anchor="middle">Stay close, a calm word or</text>
+<text x="730.0" y="256.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16"  fill="#fff" text-anchor="middle">hand by the crate is fine</text>
+<path d="M170,276 L170,330" fill="none" stroke="#55626F" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M730,276 L730,330" fill="none" stroke="#55626F" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="30" y="334" width="280" height="74" rx="10" fill="#DDEB55" stroke="#17706A" stroke-width="2"/>
+<text x="170.0" y="366.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16"  fill="#1E2B38" text-anchor="middle">Straight back into the crate</text>
+<text x="170.0" y="388.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16"  fill="#1E2B38" text-anchor="middle">Praise calmly, then sleep</text>
+<rect x="590" y="334" width="280" height="74" rx="10" fill="#DDEB55" stroke="#17706A" stroke-width="2"/>
+<text x="730.0" y="366.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16"  fill="#1E2B38" text-anchor="middle">Don't let them out to play</text>
+<text x="730.0" y="388.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16"  fill="#1E2B38" text-anchor="middle">Practice crate time by day</text>
+<text x="30" y="450" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">Not sure? With a very young puppy, take them out: a quick, boring trip beats an accident in the crate.</text>
+<text x="30" y="478" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55626F">Crying that is intense, nonstop or getting worse after a week or two is a reason to slow down and get help.</text>
+</svg>
