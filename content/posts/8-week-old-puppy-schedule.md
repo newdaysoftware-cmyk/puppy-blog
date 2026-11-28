@@ -118,7 +118,7 @@ Build alone time up gradually, starting with a few minutes while you are still i
 ## Signs the schedule needs tweaking
 
 - **Lots of accidents:** potty breaks are too far apart, or your puppy has too much unsupervised freedom. Shorten the gaps and supervise more closely.
-- **A biting, zooming puppy in the evening:** usually overtiredness. Add a nap earlier in the evening and keep play sessions shorter.
+- **A biting, zooming puppy in the evening:** usually overtiredness. Add a nap earlier in the evening and keep play sessions shorter. Our guide on [how to train your puppy not to bite](/biting-chewing/how-to-train-puppy-not-to-bite/) covers redirection step by step.
 - **Won't settle in the crate:** add more crate practice during the day with treats and chews, and make sure they've had a potty break and some play first.
 - **Sudden change in toilet habits, very frequent peeing or straining:** check with your vet. Urinary infections and tummy upsets are common in young puppies and can look like training problems.
 

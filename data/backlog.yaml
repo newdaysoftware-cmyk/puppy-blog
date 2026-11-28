@@ -5,7 +5,7 @@
 - {keyword: "puppy crying in crate", volume: 440, kd: 17, category: crate-training, priority: 1, status: done, slug: puppy-crying-in-crate-at-night, merges: ["how to get puppies to stop crying (590, kd5)"]}
 - {keyword: "how long can a puppy hold its bladder", volume: 320, kd: 11, category: potty-training, priority: 1, status: done, slug: how-long-can-a-puppy-hold-its-bladder}
 - {keyword: "how to tire out a puppy", volume: 590, kd: 6, category: behavior, priority: 1, status: todo, notes: "mental enrichment, sniff games, settle training; overtired puppy warning"}
-- {keyword: "how to train your puppy not to bite", volume: 590, kd: 18, category: biting-chewing, priority: 1, status: todo, merges: ["how to make puppy stop biting (590, kd23)", "how do i make a puppy stop biting (590, kd22)"]}
+- {keyword: "how to train your puppy not to bite", volume: 590, kd: 18, category: biting-chewing, priority: 1, status: done, slug: how-to-train-puppy-not-to-bite, merges: ["how to make puppy stop biting (590, kd23)", "how do i make a puppy stop biting (590, kd22)"]}
 - {keyword: "how to stop a puppy from nipping at you", volume: 590, kd: 21, category: biting-chewing, priority: 2, status: todo, notes: "different intent from biting guide: nipping at hands/ankles/clothes while walking; link both ways"}
 - {keyword: "how to get a puppy to stop whining", volume: 590, kd: 13, category: behavior, priority: 1, status: todo, notes: "daytime whining causes; link crate crying post for nights"}
 - {keyword: "how to train a puppy to stay", volume: 590, kd: 13, category: basic-commands, priority: 1, status: todo, merges: ["how to train your puppy to stay", "how do you train a puppy to stay"]}
@@ -22,20 +22,23 @@
 - {keyword: "when does a puppy turn into a dog", volume: 590, kd: 22, category: puppy-care, priority: 3, status: todo}
 - {keyword: "how to hold puppies", volume: 590, kd: 8, category: puppy-care, priority: 3, status: todo}
 - {keyword: "puppy schedule", volume: 1300, kd: 56, category: puppy-schedules, priority: 2, status: todo, notes: "hub-level pillar 'puppy schedule by age' linking to every age page; higher KD so expect slow ranking"}
-- {keyword: "10 week old puppy schedule", volume: null, kd: null, category: puppy-schedules, priority: 2, status: todo}
-- {keyword: "12 week old puppy schedule", volume: null, kd: null, category: puppy-schedules, priority: 2, status: todo}
-- {keyword: "4 month old puppy schedule", volume: null, kd: null, category: puppy-schedules, priority: 3, status: todo}
-- {keyword: "puppy sleep schedule", volume: null, kd: null, category: puppy-schedules, priority: 2, status: todo}
+- {keyword: "10 week old puppy schedule", volume: 320, kd: 5, category: puppy-schedules, priority: 1, status: todo}
+- {keyword: "12 week old puppy schedule", volume: 260, kd: 14, category: puppy-schedules, priority: 2, status: todo}
+- {keyword: "4 month old puppy schedule", volume: null, kd: null, category: puppy-schedules, priority: 3, status: todo, notes: "SE Ranking had no data 2026-11-28; try variant '16 week old puppy schedule'"}
+- {keyword: "puppy sleep schedule", volume: 320, kd: 15, category: puppy-schedules, priority: 1, status: todo}
 - {keyword: "how often do puppies pee", volume: 20, kd: 19, category: potty-training, priority: 3, status: todo, notes: "low volume, may be covered by bladder post: check cannibalization first"}
-- {keyword: "puppy peeing in crate", volume: null, kd: null, category: potty-training, priority: 2, status: todo}
+- {keyword: "puppy peeing in crate", volume: 20, kd: 7, category: potty-training, priority: 2, status: todo}
 - {keyword: "how to potty train a puppy", volume: 33100, kd: 81, category: potty-training, priority: 3, status: todo, notes: "pillar; very hard: write once the potty cluster has 5+ supporting posts"}
 - {keyword: "crate training puppy", volume: 33100, kd: 71, category: crate-training, priority: 3, status: todo, notes: "pillar; write once crate cluster has 4+ supporting posts"}
-- {keyword: "how long can a puppy stay in a crate", volume: null, kd: null, category: crate-training, priority: 2, status: todo}
-- {keyword: "what size crate for puppy", volume: null, kd: null, category: crate-training, priority: 2, status: todo, notes: "commercial-adjacent; affiliate potential"}
-- {keyword: "puppy socialization checklist", volume: null, kd: null, category: behavior, priority: 2, status: todo}
+- {keyword: "how long can a puppy stay in a crate", volume: 20, kd: 12, category: crate-training, priority: 2, status: todo}
+- {keyword: "what size crate for puppy", volume: 170, kd: 22, category: crate-training, priority: 2, status: todo, notes: "commercial-adjacent; affiliate potential"}
+- {keyword: "puppy socialization checklist", volume: 590, kd: 10, category: behavior, priority: 1, status: todo}
 - {keyword: "puppy separation anxiety", volume: 660, kd: 47, category: behavior, priority: 3, status: todo}
 - {keyword: "puppy teething", volume: 5400, kd: 60, category: biting-chewing, priority: 3, status: todo, notes: "timeline by age; teething relief without meds"}
-- {keyword: "puppy jumping on people", volume: null, kd: null, category: behavior, priority: 2, status: todo}
-- {keyword: "loose leash walking puppy", volume: null, kd: null, category: basic-commands, priority: 2, status: todo}
-- {keyword: "teach puppy to come when called", volume: null, kd: null, category: basic-commands, priority: 2, status: todo}
-- {keyword: "leave it command puppy", volume: null, kd: null, category: basic-commands, priority: 2, status: todo}
+- {keyword: "puppy jumping on people", volume: 50, kd: 22, category: behavior, priority: 2, status: todo}
+- {keyword: "loose leash walking puppy", volume: 10, kd: 15, category: basic-commands, priority: 2, status: todo}
+- {keyword: "teach puppy to come when called", volume: 90, kd: 13, category: basic-commands, priority: 2, status: todo}
+- {keyword: "leave it command puppy", volume: null, kd: null, category: basic-commands, priority: 2, status: todo, notes: "no SE Ranking data 2026-11-28; try 'how to teach a puppy leave it'"}
+- {keyword: "puppy witching hour", volume: null, kd: null, category: behavior, priority: 2, status: todo, notes: "evening zoomies/biting from overtiredness; link biting guide + schedule"}
+- {keyword: "puppy biting when picked up", volume: null, kd: null, category: biting-chewing, priority: 3, status: todo, notes: "handling sensitivity; cooperative care steps; check overlap with biting guide first"}
+- {keyword: "puppy teething timeline", volume: null, kd: null, category: biting-chewing, priority: 3, status: todo, notes: "may merge into 'puppy teething' pillar; adult teeth ~12-16 wks start, done ~6-7 months"}
