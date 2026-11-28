@@ -34,3 +34,8 @@ New domains get little traffic for the first 3 to 6 months. The fastest route is
 (Weekly reviews append dated notes below: what is ranking, what changed and why.)
 
 - 2026-11-28: Launched with 3 posts (8-week schedule, crate crying at night, bladder chart). Site is on github.io, so no SE Ranking data for it yet; ranking checks start once indexed (2 to 4 weeks). Note that the SE Ranking subscription renews/expires around 2026-12-06 with ~3,800 units left: use keyword metrics sparingly (one batch call per run).
+
+
+## Content mix decision (2026-11-28)
+
+Owner decision: about 70% how-to and 30% buying-decision guides (`type: buying-guide`). Reason: informational queries lose many clicks to AI answers, while purchase-decision queries keep more clicks and earn far more per visitor once affiliates are added. Buying guides never claim testing or ownership. See AGENT.md "Content mix".
