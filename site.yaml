@@ -3,8 +3,9 @@ name: Puppy Playbook
 tagline: Clear, calm answers for life with a new puppy
 description: Practical, research-based puppy training guides for first-time owners — potty training, crate training, biting, schedules and basic commands.
 language: en
-base_url: https://example.github.io   # replaced once the GitHub repo is known
-base_path: ""                         # e.g. "/puppy-blog" for a github.io project site; "" for a custom domain
+base_url: https://newdaysoftware-cmyk.github.io   # switch to the custom domain when there is one
+base_path: "/puppy-blog"                          # set to "" when moving to a custom domain
+custom_domain: ""                                 # e.g. puppyplaybook.com; writes a CNAME file
 contact_email: ""                     # shown on the contact page when set
 adsense_client: ""                    # e.g. ca-pub-1234567890; ads script only loads when set
 google_site_verification: ""          # Search Console HTML-tag token
