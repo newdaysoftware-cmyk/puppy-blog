@@ -107,6 +107,11 @@ def main():
             for i in p["faq"]]}
         posts.append(p)
     posts.sort(key=lambda p: (p["date"], p["title"]), reverse=True)
+    import quality  # pre-publish quality gate (see quality.py)
+    q_errors, q_warnings = quality.check(posts)
+    errors += q_errors
+    for w in q_warnings:
+        print("warning:", w)
 
     active_cats = []
     for c in categories:
