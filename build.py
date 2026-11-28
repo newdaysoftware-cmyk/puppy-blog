@@ -201,6 +201,8 @@ def main():
             if h not in valid:
                 errors.append(f"{path}: broken internal link {href}")
 
+    if not (out / "static/img/og-default.png").exists():
+        errors.append("missing static/img/og-default.png (social share image)")
     if errors:
         print("BUILD FAILED:\n  " + "\n  ".join(sorted(set(errors))), file=sys.stderr)
         sys.exit(1)
