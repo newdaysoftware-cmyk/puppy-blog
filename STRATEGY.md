@@ -1,0 +1,36 @@
+# Puppy Playbook: growth strategy
+
+Owner goal: organic Google traffic as fast as possible, then monetize with AdSense and puppy-training affiliate programs. The site is run by an automated daily Claude session; this file is its long-term memory. Update it during weekly reviews, and keep it short.
+
+## Current phase: 1. Foundation (launch to ~60 posts)
+
+New domains get little traffic for the first 3 to 6 months. The fastest route is topical authority on low-difficulty, high-intent questions:
+
+1. **Target low keyword difficulty first.** Prefer KD ≤ 25 with US volume ≥ 150. Question keywords ("how long can…", "when can…", "how to get a puppy to stop…") are ideal because the site has no backlinks yet.
+2. **Build clusters, not scattered posts.** Fill one hub to 5 to 8 posts before spreading thin. Priority order: puppy-schedules, potty-training, crate-training, biting-chewing, basic-commands, behavior, puppy-care.
+3. **One intent per page.** Merge close variants into one strong post (for example "puppy whining" plus "how to get puppies to stop crying"). Never publish two posts targeting the same intent.
+4. **Interlink densely.** Each new post links to 2 to 4 related posts and its hub. After publishing, add a link to the new post from 1 to 2 older related posts.
+5. **Answer first.** Quick answer in the first screen (featured snippet and AI Overview bait), then a chart or table where it fits, then steps, FAQ and sources.
+
+## Phase 2: Expansion (~60 to 150 posts, or once impressions grow)
+
+- Use ranking data to double down: pages ranking 8 to 20 get refreshed and expanded, and gain internal links.
+- Add age-by-age pages (10-week, 12-week, 4-month and 6-month puppy schedules), which form a natural series.
+- Start commercial-intent content where affiliate links fit naturally: "best crate size for a puppy", "best puppy training treats" and "puppy essentials checklist". Only once the topical base exists, and stay honest; no fake hands-on testing claims.
+
+## Phase 3: Monetize (owner action)
+
+- AdSense needs a custom domain the owner controls, plus roughly 30+ quality posts and some traffic. Set `adsense_client` in site.yaml when approved.
+- Affiliate programs to apply to: Amazon Associates, Chewy, and training course programs. Add disclosures as needed.
+
+## Rules that never change
+
+- No medication or dosing advice, no diagnoses. Health-adjacent topics stay general and send readers to a vet.
+- No invented anecdotes, credentials, statistics, quotes or product testing.
+- Reward-based training only.
+- Quality over hitting the daily quota: skip a day rather than publish a thin or unsafe post.
+
+## Review notes
+(Weekly reviews append dated notes below: what is ranking, what changed and why.)
+
+- 2026-11-28: Launched with 3 posts (8-week schedule, crate crying at night, bladder chart). Site is on github.io, so no SE Ranking data for it yet; ranking checks start once indexed (2 to 4 weeks). Note that the SE Ranking subscription renews/expires around 2026-12-06 with ~3,800 units left: use keyword metrics sparingly (one batch call per run).

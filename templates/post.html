@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block title %}{{ post.seo_title or post.title }} | {{ site.name }}{% endblock %}
+{% block description %}{{ post.description }}{% endblock %}
+{% block og_type %}article{% endblock %}
+{% block schema %}
+<script type="application/ld+json">{{ {
+  "@context":"https://schema.org","@type":"Article","headline":post.title,"description":post.description,
+  "datePublished":post.date.isoformat(),"dateModified":post.updated.isoformat(),
+  "mainEntityOfPage":abs_url(post.path),"wordCount":post.words,
+  "author":{"@type":"Organization","name":site.name + " editorial team","url":abs_url('/about/')},
+  "publisher":{"@type":"Organization","name":site.name,"logo":{"@type":"ImageObject","url":abs_url('/static/img/favicon.svg')}},
+  "image":abs_url('/static/img/og-default.png')
+} | tojson_safe | safe }}</script>
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+  {"@type":"ListItem","position":1,"name":"Home","item":abs_url('/')},
+  {"@type":"ListItem","position":2,"name":post.cat.name,"item":abs_url('/' ~ post.category ~ '/')},
+  {"@type":"ListItem","position":3,"name":post.title,"item":abs_url(post.path)}]} | tojson_safe | safe }}</script>
+{% if post.faq %}<script type="application/ld+json">{{ post.faq_schema | tojson_safe | safe }}</script>{% endif %}
+{% endblock %}
+{% block content %}
+<article class="article">
+  <header class="wrap article-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ url('/') }}">Home</a><span aria-hidden="true">/</span><a href="{{ url('/' ~ post.category ~ '/') }}">{{ post.cat.name }}</a></nav>
+    <h1>{{ post.title }}</h1>
+    <p class="article-meta">
+      <span>Updated <time datetime="{{ post.updated.isoformat() }}">{{ post.updated | nice_date }}</time></span>
+      <span>{{ post.minutes }} min read</span>
+      <a href="{{ url('/editorial-policy/') }}">How we research</a>
+    </p>
+  </header>
+  <div class="wrap article-body">
+    <aside class="quick-answer" aria-label="Quick answer">
+      <h2>The short answer</h2>
+      <p>{{ post.quick_answer }}</p>
+    </aside>
+    {% if post.toc|length > 2 %}
+    <details class="toc" open>
+      <summary>In this guide</summary>
+      <ol>{% for id, name in post.toc %}<li><a href="#{{ id }}">{{ name }}</a></li>{% endfor %}</ol>
+    </details>
+    {% endif %}
+    <div class="prose">{{ post.html | safe }}</div>
+
+    {% if post.faq %}
+    <section class="faq">
+      <h2 id="faq">Common questions</h2>
+      {% for item in post.faq %}
+      <details><summary>{{ item.q }}</summary><p>{{ item.a }}</p></details>
+      {% endfor %}
+    </section>
+    {% endif %}
+
+    {% if post.sources %}
+    <section class="sources">
+      <h2 id="sources">Sources</h2>
+      <ul>{% for s in post.sources %}<li><a href="{{ s.url }}" rel="nofollow noopener" target="_blank">{{ s.title }}</a>{% if s.publisher %}, {{ s.publisher }}{% endif %}</li>{% endfor %}</ul>
+      <p class="note">This guide is general training information. It does not replace advice from your veterinarian or a certified trainer who has met your puppy.</p>
+    </section>
+    {% endif %}
+  </div>
+
+  {% if post.related %}
+  <section class="wrap related">
+    <h2>Keep reading</h2>
+    <ul class="related-grid">
+      {% for r in post.related %}
+      <li><a class="post-card" href="{{ url(r.path) }}"><span class="post-cat">{{ r.cat.name }}</span><span class="post-title">{{ r.title }}</span><span class="post-meta">{{ r.minutes }} min read</span></a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+</article>
+{% endblock %}

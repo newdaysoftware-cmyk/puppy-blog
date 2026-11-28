@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}{{ site.name }}: Puppy Training Guides for New Owners{% endblock %}
+{% block schema %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"WebSite","name":site.name,"url":abs_url('/'),"description":site.description} | tojson_safe | safe }}</script>
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"Organization","name":site.name,"url":abs_url('/'),"logo":abs_url('/static/img/favicon.svg')} | tojson_safe | safe }}</script>
+{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1>Raise a puppy you can actually live with.</h1>
+      <p class="lede">Step-by-step guides for the first months: potty training, crate nights, sharp little teeth and a daily routine that keeps everyone sane. Each one is checked against veterinary and certified-trainer sources.</p>
+      {% if posts %}<a class="btn" href="{{ url(posts[-1].path if posts|length < 3 else '/guides/') }}">{{ 'Start with the basics' if posts|length < 3 else 'Browse all guides' }}</a>{% endif %}
+    </div>
+    <div class="hero-art">{{ icons.pup() }}</div>
+  </div>
+</section>
+
+<section class="wrap section">
+  <h2 class="section-title">Find help by topic</h2>
+  <ul class="topic-grid">
+    {% for c in cats %}
+    <li class="topic">
+      <a href="{{ url(c.path) }}">
+        <span class="topic-icon">{{ icons.icon(c.icon) }}</span>
+        <span class="topic-name">{{ c.name }}</span>
+        <span class="topic-blurb">{{ c.blurb }}</span>
+        <span class="topic-count">{{ c.posts|length }} guide{{ 's' if c.posts|length != 1 }}</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="wrap section">
+  <h2 class="section-title">Newest guides</h2>
+  <ol class="post-list">
+    {% for p in posts[:10] %}
+    <li>
+      <a class="post-card" href="{{ url(p.path) }}">
+        <span class="post-cat">{{ p.cat.name }}</span>
+        <span class="post-title">{{ p.title }}</span>
+        <span class="post-desc">{{ p.description }}</span>
+        <span class="post-meta">{{ p.minutes }} min read</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+{% endblock %}

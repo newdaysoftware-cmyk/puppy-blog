@@ -1,0 +1,43 @@
+# Topic hubs. A hub page is only built (and shown in navigation) once it has at least one guide.
+- slug: puppy-schedules
+  name: Schedules and routines
+  short: Schedules
+  icon: clock
+  blurb: Daily schedules, sleep and routines by age, so your puppy knows what comes next.
+  intro: A predictable day is the backbone of every other kind of training. These guides lay out realistic schedules for each age, from the first night home to six months, including sleep, meals, potty breaks and short training sessions.
+- slug: potty-training
+  name: Potty training
+  short: Potty training
+  icon: grass
+  blurb: House training that works — timing, bladder limits, accidents and nights.
+  intro: Potty training is mostly about timing and supervision, not punishment. These guides cover how long puppies can really hold it, how often to take them out, what to do about accidents and how to get through the night.
+- slug: crate-training
+  name: Crate training
+  short: Crate training
+  icon: crate
+  blurb: Make the crate a place your puppy chooses, including the hard first nights.
+  intro: A crate is a safe den, a potty training aid and a travel space — when it is introduced slowly. These guides cover setting it up, crying at night, how long a puppy can stay in and how to build calm alone time.
+- slug: biting-chewing
+  name: Biting and chewing
+  short: Biting
+  icon: bone
+  blurb: Nipping, mouthing and chewing — why it happens and how to redirect it.
+  intro: Mouthing is normal puppy behavior, but sharp teeth on hands and furniture still need a plan. These guides explain what drives biting and chewing at each age and the redirection methods that actually reduce it.
+- slug: basic-commands
+  name: Basic commands
+  short: Commands
+  icon: paw
+  blurb: Sit, stay, come, leave it and loose-leash walking, taught step by step.
+  intro: Short, reward-based sessions teach puppies faster than long drills. These guides break each cue into small steps you can practice in a few minutes a day.
+- slug: behavior
+  name: Behavior and socialization
+  short: Behavior
+  icon: heart
+  blurb: Socialization, whining, jumping, barking and alone-time skills.
+  intro: The first months shape how your puppy sees the world. These guides cover socialization, common problem behaviors and building a confident, settled dog.
+- slug: puppy-care
+  name: Everyday puppy care
+  short: Care
+  icon: bowl
+  blurb: Feeding, walks, baths and the practical basics of a growing puppy.
+  intro: Training goes better when the basics are right. These guides cover feeding amounts, first walks, bathing and the everyday care questions new owners ask most. For anything medical, your veterinarian is the right source.

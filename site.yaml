@@ -1,0 +1,10 @@
+# Site configuration. When the custom domain is live, set base_url to it and base_path to "".
+name: Puppy Playbook
+tagline: Clear, calm answers for life with a new puppy
+description: Practical, research-based puppy training guides for first-time owners — potty training, crate training, biting, schedules and basic commands.
+language: en
+base_url: https://example.github.io   # replaced once the GitHub repo is known
+base_path: ""                         # e.g. "/puppy-blog" for a github.io project site; "" for a custom domain
+contact_email: ""                     # shown on the contact page when set
+adsense_client: ""                    # e.g. ca-pub-1234567890; ads script only loads when set
+google_site_verification: ""          # Search Console HTML-tag token

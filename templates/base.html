@@ -1,0 +1,74 @@
+{% import "icons.html" as icons %}<!doctype html>
+<html lang="{{ site.language }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ site.name }}{% endblock %}</title>
+<meta name="description" content="{% block description %}{{ site.description }}{% endblock %}">
+<link rel="canonical" href="{{ abs_url(page_path) }}">
+<meta name="robots" content="{% block robots %}index, follow, max-image-preview:large{% endblock %}">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ self.title() }}">
+<meta property="og:description" content="{{ self.description() }}">
+<meta property="og:url" content="{{ abs_url(page_path) }}">
+<meta property="og:type" content="{% block og_type %}website{% endblock %}">
+<meta property="og:image" content="{{ abs_url('/static/img/og-default.png') }}">
+<meta name="twitter:card" content="summary_large_image">
+{% if site.google_site_verification %}<meta name="google-site-verification" content="{{ site.google_site_verification }}">{% endif %}
+<link rel="icon" href="{{ url('/static/img/favicon.svg') }}" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ url('/feed.xml') }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Literata:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url('/static/css/style.css') }}">
+{% if site.adsense_client %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense_client }}" crossorigin="anonymous"></script>{% endif %}
+{% block schema %}{% endblock %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="logo" href="{{ url('/') }}" aria-label="{{ site.name }} home">
+      {{ icons.logo() }}<span>Puppy<b>Playbook</b></span>
+    </a>
+    <nav class="main-nav" aria-label="Topics">
+      <details class="nav-menu">
+        <summary>Topics</summary>
+        <ul>
+          {% for c in nav %}<li><a href="{{ url(c.path) }}">{{ icons.icon(c.icon) }}{{ c.name }}</a></li>{% endfor %}
+          <li><a href="{{ url('/guides/') }}">All guides</a></li>
+        </ul>
+      </details>
+      <a href="{{ url('/guides/') }}" class="nav-link">All guides</a>
+      <a href="{{ url('/about/') }}" class="nav-link">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+{% block content %}{% endblock %}
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="logo logo-footer" href="{{ url('/') }}">{{ icons.logo() }}<span>Puppy<b>Playbook</b></span></a>
+      <p>{{ site.tagline }}. Our guides are general training information, not veterinary advice. If your puppy seems unwell, call your vet.</p>
+    </div>
+    <div>
+      <h2>Topics</h2>
+      <ul>{% for c in nav %}<li><a href="{{ url(c.path) }}">{{ c.name }}</a></li>{% endfor %}</ul>
+    </div>
+    <div>
+      <h2>Site</h2>
+      <ul>
+        <li><a href="{{ url('/about/') }}">About</a></li>
+        <li><a href="{{ url('/editorial-policy/') }}">Editorial policy</a></li>
+        <li><a href="{{ url('/contact/') }}">Contact</a></li>
+        <li><a href="{{ url('/privacy-policy/') }}">Privacy policy</a></li>
+        <li><a href="{{ url('/disclaimer/') }}">Disclaimer and disclosures</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="wrap copyright">© {{ year }} {{ site.name }}</p>
+</footer>
+</body>
+</html>
