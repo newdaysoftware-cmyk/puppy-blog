@@ -35,6 +35,7 @@ New domains get little traffic for the first 3 to 6 months. The fastest route is
 
 - 2026-11-28: Launched with 3 posts (8-week schedule, crate crying at night, bladder chart). Site is on github.io, so no SE Ranking data for it yet; ranking checks start once indexed (2 to 4 weeks). Note that the SE Ranking subscription renews/expires around 2026-12-06 with ~3,800 units left: use keyword metrics sparingly (one batch call per run).
 
+- 2026-11-29 (note, not a full review): SE Ranking API credits ran out, earlier than the ~2026-12-06 renewal expected. Until credits return, pick backlog items that already have volume/kd first; for null items, use SERP research (PAA, competing pages) and favor long-tail question/"what size/vs" phrasing. First buying guide published; 5 more buying-guide ideas queued so the 70/30 mix can be met.
 
 ## Content mix decision (2026-11-28)
 

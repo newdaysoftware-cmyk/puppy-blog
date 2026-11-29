@@ -31,7 +31,7 @@
 - {keyword: "how to potty train a puppy", volume: 33100, kd: 81, category: potty-training, priority: 3, status: todo, notes: "pillar; very hard: write once the potty cluster has 5+ supporting posts"}
 - {keyword: "crate training puppy", volume: 33100, kd: 71, category: crate-training, priority: 3, status: todo, notes: "pillar; write once crate cluster has 4+ supporting posts"}
 - {keyword: "how long can a puppy stay in a crate", volume: 20, kd: 12, category: crate-training, priority: 2, status: todo}
-- {keyword: "what size crate for puppy", volume: 170, kd: 22, category: crate-training, priority: 2, status: todo, notes: "commercial-adjacent; affiliate potential"}
+- {keyword: "what size crate for puppy", volume: 170, kd: 22, category: crate-training, priority: 2, status: done, slug: what-size-crate-for-puppy, notes: "first buying guide (type: buying-guide)"}
 - {keyword: "puppy socialization checklist", volume: 590, kd: 10, category: behavior, priority: 1, status: todo}
 - {keyword: "puppy separation anxiety", volume: 660, kd: 47, category: behavior, priority: 3, status: todo}
 - {keyword: "puppy teething", volume: 5400, kd: 60, category: biting-chewing, priority: 3, status: todo, notes: "timeline by age; teething relief without meds"}
@@ -42,3 +42,8 @@
 - {keyword: "puppy witching hour", volume: null, kd: null, category: behavior, priority: 2, status: todo, notes: "evening zoomies/biting from overtiredness; link biting guide + schedule"}
 - {keyword: "puppy biting when picked up", volume: null, kd: null, category: biting-chewing, priority: 3, status: todo, notes: "handling sensitivity; cooperative care steps; check overlap with biting guide first"}
 - {keyword: "puppy teething timeline", volume: null, kd: null, category: biting-chewing, priority: 3, status: todo, notes: "may merge into 'puppy teething' pillar; adult teeth ~12-16 wks start, done ~6-7 months"}
+- {keyword: "wire vs plastic dog crate", volume: null, kd: null, category: crate-training, priority: 1, status: todo, notes: "type: buying-guide; comparison table expanded beyond the crate-size post's type table (travel, airline, noise, cleaning, chewers); avoid overlap with what-size-crate-for-puppy"}
+- {keyword: "best puppy training treats", volume: null, kd: null, category: basic-commands, priority: 1, status: todo, notes: "type: buying-guide; criteria (size, softness, calories vs daily ration, ingredients), not a brand top-10; link how-to-teach-puppy"}
+- {keyword: "best chew toys for puppies", volume: null, kd: null, category: biting-chewing, priority: 1, status: todo, notes: "type: buying-guide; safety criteria by chewing style and teething stage; link biting guide"}
+- {keyword: "puppy essentials checklist", volume: null, kd: null, category: puppy-care, priority: 2, status: todo, notes: "type: buying-guide; what you actually need on day one vs later"}
+- {keyword: "what size harness for puppy", volume: null, kd: null, category: basic-commands, priority: 2, status: todo, notes: "type: buying-guide; measuring girth/neck, harness vs collar for puppies"}
