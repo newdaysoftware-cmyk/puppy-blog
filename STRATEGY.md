@@ -37,6 +37,8 @@ New domains get little traffic for the first 3 to 6 months. The fastest route is
 
 - 2026-11-29 (note, not a full review): SE Ranking API credits ran out, earlier than the ~2026-12-06 renewal expected. Until credits return, pick backlog items that already have volume/kd first; for null items, use SERP research (PAA, competing pages) and favor long-tail question/"what size/vs" phrasing. First buying guide published; 5 more buying-guide ideas queued so the 70/30 mix can be met.
 
+- 2026-11-30 (weekly review): Site is 2 days old on ivandorian.com; SE Ranking credits still exhausted, so no ranking data and no new keyword metrics. No refresh needed yet. Kept backlog order; buying guides run until 3 of the last 10 posts qualify (now 2 of 6). Next review: check indexing/rankings once credits return. Owner action still open: add SE Ranking API credits.
+
 ## Content mix decision (2026-11-28)
 
 Owner decision: about 70% how-to and 30% buying-decision guides (`type: buying-guide`). Reason: informational queries lose many clicks to AI answers, while purchase-decision queries keep more clicks and earn far more per visitor once affiliates are added. Buying guides never claim testing or ownership. See AGENT.md "Content mix".
