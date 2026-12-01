@@ -97,7 +97,7 @@ You can start training on the first day, as long as you keep it short and fun. T
 
 - **Name recognition.** Say their name once, reward the moment they look at you.
 - **Potty on cue.** Say a word such as "go potty" while they are going, then reward. Over weeks, the word starts to prompt the behavior.
-- **Sit.** Lure the nose up and back with a treat; reward the moment the bottom touches the floor.
+- **Sit.** Lure the nose up and back with a treat; reward the moment the bottom touches the floor. Tiny, soft pieces work best at this age (see [how to choose puppy training treats](/basic-commands/best-puppy-training-treats/)).
 - **Handling.** Gently touch ears, paws and mouth, pairing each touch with a treat. This makes vet visits and grooming much easier later.
 - **Crate comfort.** Toss treats into the crate and let them wander in and out with the door open.
 
