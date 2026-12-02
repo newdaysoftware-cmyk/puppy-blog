@@ -25,7 +25,7 @@
 - {keyword: "10 week old puppy schedule", volume: 320, kd: 5, category: puppy-schedules, priority: 1, status: todo}
 - {keyword: "12 week old puppy schedule", volume: 260, kd: 14, category: puppy-schedules, priority: 2, status: todo}
 - {keyword: "4 month old puppy schedule", volume: null, kd: null, category: puppy-schedules, priority: 3, status: todo, notes: "SE Ranking had no data 2026-11-28; try variant '16 week old puppy schedule'"}
-- {keyword: "puppy sleep schedule", volume: 320, kd: 15, category: puppy-schedules, priority: 1, status: todo}
+- {keyword: "puppy sleep schedule", volume: 320, kd: 15, category: puppy-schedules, priority: 1, status: done, slug: puppy-sleep-schedule, merges: ["how much do puppies sleep", "how long do puppies sleep"]}
 - {keyword: "how often do puppies pee", volume: 20, kd: 19, category: potty-training, priority: 3, status: todo, notes: "low volume, may be covered by bladder post: check cannibalization first"}
 - {keyword: "puppy peeing in crate", volume: 20, kd: 7, category: potty-training, priority: 2, status: todo}
 - {keyword: "how to potty train a puppy", volume: 33100, kd: 81, category: potty-training, priority: 3, status: todo, notes: "pillar; very hard: write once the potty cluster has 5+ supporting posts"}
@@ -52,3 +52,6 @@
 - {keyword: "clicker training a puppy", volume: null, kd: null, category: basic-commands, priority: 2, status: todo, notes: "how-to: charging the marker, clicker vs verbal 'yes', timing; link best-puppy-training-treats"}
 - {keyword: "how to wean a puppy off treats", volume: null, kd: null, category: basic-commands, priority: 3, status: todo, notes: "how-to: continuous to intermittent reinforcement, life rewards; link treats guide; check overlap with how-to-teach-puppy pillar"}
 - {keyword: "treat pouch vs fanny pack for dog training", volume: null, kd: null, category: basic-commands, priority: 3, status: todo, notes: "possible type: buying-guide; Guelph: wash pouches after use, chewed pouches can cause blockage; verify search demand first, may be too thin"}
+- {keyword: "puppy waking up early", volume: null, kd: null, category: puppy-schedules, priority: 3, status: todo, notes: "5 a.m. wake-ups: bladder, light, learned whining; short FAQ-level coverage exists in puppy-sleep-schedule, only write if search data shows separate demand"}
+- {keyword: "where should my puppy sleep the first night", volume: null, kd: null, category: crate-training, priority: 2, status: todo, notes: "crate in bedroom vs pen vs bed; check overlap with crate-crying post and sleep schedule first"}
+- {keyword: "how much exercise does a puppy need", volume: null, kd: null, category: puppy-care, priority: 2, status: todo, notes: "pairs with sleep/overtired content; avoid unsourced '5 minutes per month' rule unless a credible source backs it, note the debate"}
