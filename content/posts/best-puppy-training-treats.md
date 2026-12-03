@@ -105,7 +105,7 @@ The Guelph team adds a food-safety point: wet, raw or homemade rewards left unre
 
 ## How do you match treat value to the situation?
 
-The AKC and Preventive Vet both describe a "value ladder": the harder the task or the busier the place, the better the treat needs to be. Kibble may be plenty for a sit in your kitchen and useless in a park full of squirrels.
+The AKC and Preventive Vet both describe a "value ladder": the harder the task or the busier the place, the better the treat needs to be. Kibble may be plenty for a sit in your kitchen and useless in a park full of squirrels. The same applies when you [train a puppy to stay](/basic-commands/how-to-train-a-puppy-to-stay/): each new distraction calls for a better treat.
 
 | Value | Examples | When to use it |
 |---|---|---|
