@@ -47,7 +47,7 @@ Puppies don't bite to be mean. Veterinary behaviorists describe nipping and mout
 - **Play.** Puppies wrestle and bite each other in play. When they come home, you become the new littermate.
 - **Exploring.** A puppy's mouth is how they investigate the world, a bit like a toddler's hands.
 - **Teething.** Adult teeth usually start coming in around 12 to 16 weeks, and sore gums make chewing feel good. Teething drives a lot of gnawing on furniture and shoes as well as hands.
-- **Overtiredness and overexcitement.** A puppy who has missed a nap, or who has been wound up by rough play, has much less self-control. This is why biting often spikes in the evening.
+- **Overtiredness and overexcitement.** A puppy who has missed a nap, or who has been wound up by rough play, has much less self-control. This is why biting often spikes in the evening. Calm brain work such as sniffing games and food puzzles uses up energy without winding your puppy up further; see [how to tire out a puppy](/behavior/how-to-tire-out-a-puppy/) for ideas.
 - **Attention.** If biting reliably gets a reaction (squealing, chasing, pushing them away), a puppy learns it is a great way to start a game.
 
 Knowing which cause is behind a particular biting session tells you which fix to reach for.

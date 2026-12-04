@@ -75,7 +75,7 @@ As your puppy grows, the awake part stretches. Embrace's sample routine suggests
 
 ## Signs your puppy is overtired
 
-Tired puppies don't always look sleepy. Some show it the obvious way, with yawning, lying down and heavy eyelids. Others do the opposite. Behaviorist Karen London points out that a puppy who is "all wound up" is often exhausted rather than under-exercised, and that many puppies get mouthier when tired.
+Tired puppies don't always look sleepy. Some show it the obvious way, with yawning, lying down and heavy eyelids. Others do the opposite. Behaviorist Karen London points out that a puppy who is "all wound up" is often exhausted rather than under-exercised, and that many puppies get mouthier when tired. That is why sniffing games and short training sessions, covered in our guide on [how to tire out a puppy](/behavior/how-to-tire-out-a-puppy/), usually work better than another long walk.
 
 Common clues it's nap time, not playtime:
 
