@@ -44,7 +44,7 @@ The most widely used guideline is that a puppy can hold their bladder for **abou
 
 Two important caveats:
 
-1. **It's a maximum, not a schedule.** The rule describes the longest your puppy can reasonably wait under calm conditions, like resting or sleeping. Planning potty breaks right at the limit means you'll often be too late.
+1. **It's a maximum, not a schedule.** The rule describes the longest your puppy can reasonably wait under calm conditions, like resting or sleeping. Planning potty breaks right at the limit means you'll often be too late, and the same goes for deciding [how long you can leave a puppy alone](/behavior/how-long-can-you-leave-a-puppy-alone/).
 2. **It stops scaling at some point.** The rule doesn't mean a 10-month-old should go 10 hours. Most adult dogs do best with a chance to go out every six to eight hours or so.
 
 ## Puppy bladder control chart by age

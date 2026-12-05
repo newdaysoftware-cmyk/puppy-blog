@@ -117,7 +117,7 @@ An 8-week-old puppy can't be left alone for a full working day. If you work outs
 - **Arrange a midday visitor.** A friend, neighbor or puppy sitter who can do a potty break, a meal and a short play session.
 - **Use a puppy pen rather than a closed crate** for longer stretches, with a bed at one end and a potty pad or turf tray at the other. A crate is for naps, not for half a day.
 
-Build alone time up gradually, starting with a few minutes while you are still in the house.
+Build alone time up gradually, starting with a few minutes while you are still in the house. Our guide on [how long you can leave a puppy alone](/behavior/how-long-can-you-leave-a-puppy-alone/) has limits by age and a step-by-step plan.
 
 ## Signs the schedule needs tweaking
 

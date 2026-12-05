@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-label="How long a puppy can be left alone by age">
+<rect width="900" height="560" fill="#fff"/>
+<text x="30" y="48" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="bold" fill="#1E2B38">How long a puppy can be left alone, by age</text>
+<text x="30" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#55626F">Range from cautious to upper figures in common guidance; assumes alone training is done</text>
+<line x1="250" y1="95" x2="250" y2="470" stroke="#E3EBE7"/><text x="250" y="492" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">0</text>
+<line x1="321" y1="95" x2="321" y2="470" stroke="#E3EBE7"/><text x="321" y="492" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">1</text>
+<line x1="392" y1="95" x2="392" y2="470" stroke="#E3EBE7"/><text x="392" y="492" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">2</text>
+<line x1="464" y1="95" x2="464" y2="470" stroke="#E3EBE7"/><text x="464" y="492" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">3</text>
+<line x1="535" y1="95" x2="535" y2="470" stroke="#E3EBE7"/><text x="535" y="492" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">4</text>
+<line x1="606" y1="95" x2="606" y2="470" stroke="#E3EBE7"/><text x="606" y="492" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">5</text>
+<line x1="678" y1="95" x2="678" y2="470" stroke="#E3EBE7"/><text x="678" y="492" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">6</text>
+<line x1="749" y1="95" x2="749" y2="470" stroke="#E3EBE7"/><text x="749" y="492" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">7</text>
+<line x1="820" y1="95" x2="820" y2="470" stroke="#E3EBE7"/><text x="820" y="492" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">8</text>
+<text x="535" y="516" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">hours alone at a stretch</text>
+<text x="30" y="138" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#1E2B38">Under 10 weeks</text>
+<rect x="286" y="115" width="36" height="34" rx="6" fill="#17706A"/>
+<text x="331" y="138" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">30 min – 1 h</text>
+<text x="30" y="198" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#1E2B38">10–12 weeks</text>
+<rect x="286" y="175" width="107" height="34" rx="6" fill="#17706A"/>
+<text x="402" y="198" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">30 min – 2 h</text>
+<text x="30" y="258" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#1E2B38">3 months</text>
+<rect x="392" y="235" width="71" height="34" rx="6" fill="#17706A"/>
+<text x="474" y="258" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">2–3 h</text>
+<text x="30" y="318" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#1E2B38">4 months</text>
+<rect x="392" y="295" width="142" height="34" rx="6" fill="#17706A"/>
+<text x="545" y="318" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">2–4 h</text>
+<text x="30" y="378" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#1E2B38">5 months</text>
+<rect x="392" y="355" width="214" height="34" rx="6" fill="#17706A"/>
+<text x="616" y="378" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">2–5 h</text>
+<text x="30" y="438" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#1E2B38">6 months +</text>
+<rect x="535" y="415" width="285" height="34" rx="6" fill="#17706A"/>
+<text x="830" y="438" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">4–8 h</text>
+<line x1="535" y1="95" x2="535" y2="470" stroke="#1E2B38" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="543" y="337" width="0" height="0"/>
+<text x="30" y="546" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F">Dashed line: 4 hours, the limit UK welfare charities (RSPCA, Dogs Trust, PDSA) suggest for adult dogs</text>
+</svg>
