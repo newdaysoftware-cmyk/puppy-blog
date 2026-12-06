@@ -81,7 +81,7 @@ Now add up a real session. Karen Pryor Clicker Training notes that a three-minut
 
 Three things follow from that chart:
 
-1. **Know your puppy's number.** Your puppy's daily calorie need depends on age, expected adult size and activity, and it changes as they grow. Use the feeding guide and calories listed on their food, and ask your vet to confirm. Then 10% of that is the most that should come from treats.
+1. **Know your puppy's number.** Your puppy's daily calorie need depends on age, expected adult size and activity, and it changes as they grow. Use the feeding guide and calories listed on their food ([how much to feed a puppy](/puppy-care/how-much-to-feed-a-puppy/) explains how to read it), and ask your vet to confirm. Then 10% of that is the most that should come from treats.
 2. **Read calories per treat, not per bag.** Most packages list kilocalories per treat or per piece. A big soft stick can list over 30 calories whole, which is fine only if you cut it into 10 or more training pieces.
 3. **Pay for treats out of the meal.** The Guelph team's suggestion is to weigh out about 90% of the day's food as meals and use the rest for training, or simply hand out a measured portion of the meal as rewards. Purina gives similar advice for puppies. This keeps a busy training day from turning into overfeeding.
 

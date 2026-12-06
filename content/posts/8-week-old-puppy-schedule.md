@@ -45,7 +45,7 @@ At this age your puppy's day revolves around a few basic needs:
 
 - **Sleep, and lots of it.** Most puppies this age sleep roughly 18 to 20 hours out of every 24. Short awake windows of 30 to 60 minutes are normal; after that, a puppy usually needs a nap whether they know it or not. Our [puppy sleep schedule](/puppy-schedules/puppy-sleep-schedule/) shows how sleep needs change as your puppy grows.
 - **Frequent potty breaks.** A tiny bladder plus a fast metabolism means they need to go out every 1 to 2 hours while awake, and immediately after waking, eating, drinking and playing. Our guide on [how long a puppy can hold its bladder](/potty-training/how-long-can-a-puppy-hold-its-bladder/) explains the limits by age.
-- **Small, regular meals.** Three to four meals a day is typical at eight weeks. Many vets suggest four, then dropping to three around 12 weeks.
+- **Small, regular meals.** Three to four meals a day is typical at eight weeks. Many vets suggest four, then dropping to three around 12 weeks. For the daily amount, see [how much to feed a puppy](/puppy-care/how-much-to-feed-a-puppy/).
 - **Short bursts of play and learning.** A few minutes at a time is plenty. Long sessions overtire a young puppy, and overtired puppies bite more.
 - **Calm, safe alone time.** A crate or a puppy pen gives them somewhere to nap and keeps them out of trouble when you cannot watch them. If you're still shopping, here's [what size crate a puppy needs](/crate-training/what-size-crate-for-puppy/).
 

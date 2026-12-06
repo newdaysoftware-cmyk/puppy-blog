@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="900" height="470" fill="#ffffff"/>
+  <text x="450" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#1E2B38">Meals per day and when to switch to adult food</text>
+  <text x="450" y="64" text-anchor="middle" font-size="15" fill="#1E2B38">Typical ranges from the veterinary sources in this article. Your vet may advise differently.</text>
+
+  <!-- column headers -->
+  <g font-size="15" font-weight="bold" fill="#17706A" text-anchor="middle">
+    <text x="320" y="104">8–12 weeks</text>
+    <text x="480" y="104">3–6 months</text>
+    <text x="640" y="104">6–12 months</text>
+    <text x="800" y="104">Adult food at</text>
+  </g>
+  <line x1="20" y1="116" x2="880" y2="116" stroke="#17706A" stroke-width="2"/>
+
+  <!-- row labels -->
+  <g fill="#1E2B38">
+    <text x="30" y="168" font-size="17" font-weight="bold">Toy and small</text>
+    <text x="30" y="190" font-size="14">under 25 lb as adults</text>
+    <text x="30" y="268" font-size="17" font-weight="bold">Medium</text>
+    <text x="30" y="290" font-size="14">25–50 lb as adults</text>
+    <text x="30" y="368" font-size="17" font-weight="bold">Large and giant</text>
+    <text x="30" y="390" font-size="14">50 lb and up as adults</text>
+  </g>
+
+  <!-- cells: row 1 -->
+  <g font-size="17" font-weight="bold" text-anchor="middle">
+    <rect x="250" y="140" width="140" height="64" rx="10" fill="#17706A"/>
+    <text x="320" y="179" fill="#ffffff">4 meals</text>
+    <rect x="410" y="140" width="140" height="64" rx="10" fill="#17706A"/>
+    <text x="480" y="179" fill="#ffffff">3–4 meals</text>
+    <rect x="570" y="140" width="140" height="64" rx="10" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+    <text x="640" y="179" fill="#1E2B38">2–3 meals</text>
+    <rect x="730" y="140" width="140" height="64" rx="10" fill="#DDEB55"/>
+    <text x="800" y="179" fill="#1E2B38">10–12 mo</text>
+  </g>
+
+  <!-- row 2 -->
+  <g font-size="17" font-weight="bold" text-anchor="middle">
+    <rect x="250" y="240" width="140" height="64" rx="10" fill="#17706A"/>
+    <text x="320" y="279" fill="#ffffff">3–4 meals</text>
+    <rect x="410" y="240" width="140" height="64" rx="10" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+    <text x="480" y="279" fill="#1E2B38">3 meals</text>
+    <rect x="570" y="240" width="140" height="64" rx="10" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+    <text x="640" y="279" fill="#1E2B38">2 meals</text>
+    <rect x="730" y="240" width="140" height="64" rx="10" fill="#DDEB55"/>
+    <text x="800" y="279" fill="#1E2B38">12–15 mo</text>
+  </g>
+
+  <!-- row 3 -->
+  <g font-size="17" font-weight="bold" text-anchor="middle">
+    <rect x="250" y="340" width="140" height="64" rx="10" fill="#17706A"/>
+    <text x="320" y="379" fill="#ffffff">3–4 meals</text>
+    <rect x="410" y="340" width="140" height="64" rx="10" fill="#17706A"/>
+    <text x="480" y="379" fill="#ffffff">3–4 meals</text>
+    <rect x="570" y="340" width="140" height="64" rx="10" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+    <text x="640" y="379" fill="#1E2B38">2–3 meals</text>
+    <rect x="730" y="340" width="140" height="64" rx="10" fill="#DDEB55"/>
+    <text x="800" y="379" fill="#1E2B38">15–24 mo</text>
+  </g>
+
+  <line x1="20" y1="424" x2="880" y2="424" stroke="#EEF4F1" stroke-width="2"/>
+  <text x="450" y="452" text-anchor="middle" font-size="14" fill="#1E2B38">Fewer, larger meals as your puppy grows. Giant breeds often stay on puppy food about 24 months.</text>
+</svg>
