@@ -70,7 +70,7 @@ Think of each awake stretch as a short sequence rather than one long play sessio
 
 ## Brain games that tire a puppy fast
 
-These need little space, work before your puppy's vaccinations are finished, and suit tired owners on rainy evenings.
+These need little space, work before your puppy's vaccinations are finished (see [when puppies can go for a walk](/puppy-care/when-can-puppies-go-for-a-walk/)), and suit tired owners on rainy evenings.
 
 ### Sniffing games
 

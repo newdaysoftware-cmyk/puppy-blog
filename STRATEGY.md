@@ -41,6 +41,8 @@ New domains get little traffic for the first 3 to 6 months. The fastest route is
 
 - 2026-12-06 (note, not a full review): SE Ranking credits still exhausted on the expected renewal date (test call failed). Puppy-care hub opened with the feeding guide (910, kd6). Next Monday review: retry SE Ranking once; if still out, keep choosing backlog items that already have volume/kd.
 
+- 2026-12-07 (weekly review): SE Ranking credits still exhausted after the expected renewal (1 failed call), so no ranking data again; site is 9 days old with 13 posts. No refresh needed. Kept backlog order and hub rule (fill puppy-care/potty, the 1-post hubs, next). Owner action still open: add SE Ranking API credits and verify the site in Google Search Console (google_site_verification is empty in site.yaml), which would give free ranking data.
+
 ## Content mix decision (2026-11-28)
 
 Owner decision: about 70% how-to and 30% buying-decision guides (`type: buying-guide`). Reason: informational queries lose many clicks to AI answers, while purchase-decision queries keep more clicks and earn far more per visitor once affiliates are added. Buying guides never claim testing or ownership. See AGENT.md "Content mix".
