@@ -87,7 +87,7 @@ So the goal is safe exposure, not none. This is how the sources rate common plac
 | Public grass, busy sidewalks, rest stops | Wait | Where many unknown dogs pee and poop |
 | Dog parks, pet stores, unknown dogs | Wait | Highest chance of contact with a sick dog |
 
-Keep every outing short and let your puppy watch from a distance before anything gets closer. For more ideas, the [8-week-old puppy schedule](/puppy-schedules/8-week-old-puppy-schedule/) has a socialization section, and [how to tire out a puppy](/behavior/how-to-tire-out-a-puppy/) covers brain games that work indoors while you wait.
+Keep every outing short and let your puppy watch from a distance before anything gets closer; the [puppy socialization checklist](/behavior/puppy-socialization-checklist/) lists what to cover and an easy first step for each item. For more ideas, the [8-week-old puppy schedule](/puppy-schedules/8-week-old-puppy-schedule/) has a socialization section, and [how to tire out a puppy](/behavior/how-to-tire-out-a-puppy/) covers brain games that work indoors while you wait.
 
 ## How do you get ready for the first walk?
 

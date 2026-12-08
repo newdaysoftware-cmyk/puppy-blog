@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="Puppy socialization window by age in weeks, as defined by different sources">
+<rect width="900" height="600" fill="#fff"/>
+<text x="30" y="46" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="bold" fill="#1E2B38">When is the puppy socialization window?</text>
+<text x="30" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#55626F">How five respected sources define it, in weeks of age. They agree on the core: roughly 3 to 12 weeks.</text>
+<rect x="549" y="120" width="62" height="350" fill="#DDEB55" opacity="0.45"/>
+<text x="580" y="114" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1E2B38" text-anchor="middle">fear period ~8–10 wks</text>
+<line x1="300" y1="130" x2="300" y2="470" stroke="#E3EBE7"/>
+<text x="300" y="492" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">0</text>
+<line x1="362" y1="130" x2="362" y2="470" stroke="#E3EBE7"/>
+<text x="362" y="492" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">2</text>
+<line x1="424" y1="130" x2="424" y2="470" stroke="#E3EBE7"/>
+<text x="424" y="492" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">4</text>
+<line x1="487" y1="130" x2="487" y2="470" stroke="#E3EBE7"/>
+<text x="487" y="492" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">6</text>
+<line x1="549" y1="130" x2="549" y2="470" stroke="#E3EBE7"/>
+<text x="549" y="492" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">8</text>
+<line x1="611" y1="130" x2="611" y2="470" stroke="#E3EBE7"/>
+<text x="611" y="492" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">10</text>
+<line x1="673" y1="130" x2="673" y2="470" stroke="#E3EBE7"/>
+<text x="673" y="492" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">12</text>
+<line x1="736" y1="130" x2="736" y2="470" stroke="#E3EBE7"/>
+<text x="736" y="492" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">14</text>
+<line x1="798" y1="130" x2="798" y2="470" stroke="#E3EBE7"/>
+<text x="798" y="492" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">16</text>
+<line x1="860" y1="130" x2="860" y2="470" stroke="#E3EBE7"/>
+<text x="860" y="492" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">18</text>
+<text x="580" y="516" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">age in weeks</text>
+<text x="30" y="173" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Purdue (quick tips)</text>
+<rect x="393" y="150" width="280" height="32" rx="6" fill="#17706A"/>
+<text x="681" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1E2B38">3–12</text>
+<text x="30" y="227" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Purdue (full guide)</text>
+<rect x="393" y="204" width="342" height="32" rx="6" fill="#17706A"/>
+<text x="744" y="226" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1E2B38">3–14</text>
+<text x="30" y="281" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">PDSA</text>
+<rect x="424" y="258" width="249" height="32" rx="6" fill="#17706A"/>
+<text x="681" y="280" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1E2B38">4–12</text>
+<text x="30" y="335" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">AVSAB</text>
+<rect x="300" y="312" width="404" height="32" rx="6" fill="#17706A"/>
+<text x="712" y="334" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1E2B38">first 3 months</text>
+<text x="30" y="389" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">VCA</text>
+<rect x="393" y="366" width="404" height="32" rx="6" fill="#17706A"/>
+<text x="403" y="388" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#fff">3–16</text>
+<text x="30" y="443" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">San Diego Humane</text>
+<rect x="300" y="420" width="373" height="32" rx="6" fill="#17706A"/>
+<rect x="673" y="420" width="187" height="32" rx="6" fill="#17706A" opacity="0.4"/>
+<text x="310" y="442" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#fff">key items by 12, rest by 18</text>
+<line x1="549" y1="130" x2="549" y2="470" stroke="#1E2B38" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="30" y="560" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F">Dashed line: 8 weeks, when most puppies come home. Everything to its right is up to you.</text>
+<text x="30" y="582" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F">Socialization keeps mattering after the window, through adolescence (VCA: 6 to 18 months).</text>
+</svg>

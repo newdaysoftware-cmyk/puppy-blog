@@ -107,7 +107,7 @@ Use pieces of their daily kibble as rewards so you don't overfeed.
 
 Puppies are most open to new experiences up to about three months of age, so the weeks right after they come home matter a lot. Short, positive introductions to different people, gentle surfaces, household noises, car rides and calm vaccinated adult dogs pay off for life. If your puppy isn't fully vaccinated yet, ask your vet which outings are safe; our guide to [when puppies can go for a walk](/puppy-care/when-can-puppies-go-for-a-walk/) shows the usual timeline. Carrying your puppy to watch the world from your arms is a common way to start.
 
-Keep every new experience short and let your puppy choose to approach. If they hide or freeze, add distance and try again another day.
+Keep every new experience short and let your puppy choose to approach. Our [puppy socialization checklist](/behavior/puppy-socialization-checklist/) breaks the people, sounds, surfaces and handling to cover into a week-by-week plan. If they hide or freeze, add distance and try again another day.
 
 ## Adjusting the schedule for a work day
 
