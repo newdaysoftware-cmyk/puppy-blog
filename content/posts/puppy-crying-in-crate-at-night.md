@@ -63,7 +63,7 @@ A puppy who napped until 9 p.m. may not be ready for bed at 10. One who missed t
 
 1. **Move the crate next to your bed.** Being able to hear, see and smell you is the single most helpful change for most puppies. You'll also hear the difference between a potty cry and a grumble. You can move the crate gradually to its permanent spot once nights are calm.
 
-2. **Make the crate comfortable and the right size.** There should be enough room to stand, turn around and lie stretched out, but not so much that one end becomes a toilet. Use a divider in a larger crate (our guide to [what size crate a puppy needs](/crate-training/what-size-crate-for-puppy/) shows how to measure and set one). Add soft bedding and something that smells like home, such as a T-shirt you've worn.
+2. **Make the crate comfortable and the right size.** There should be enough room to stand, turn around and lie stretched out, but not so much that one end becomes a toilet. Use a divider in a larger crate (our guide to [what size crate a puppy needs](/crate-training/what-size-crate-for-puppy/) shows how to measure and set one, and our [wire vs plastic crate guide](/crate-training/wire-vs-plastic-dog-crate/) helps if a rattling or very open crate seems to be part of the problem). Add soft bedding and something that smells like home, such as a T-shirt you've worn.
 
 3. **Build a predictable bedtime routine.** Play and a short training session in the evening, then a calm wind-down, a final potty break and into the crate at the same time each night. A steady [puppy sleep schedule](/puppy-schedules/puppy-sleep-schedule/) with real daytime naps makes that bedtime much easier. Our [8-week-old puppy schedule](/puppy-schedules/8-week-old-puppy-schedule/) shows how the whole day fits together.
 

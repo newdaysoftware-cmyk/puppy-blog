@@ -115,7 +115,7 @@ Interior sizing works the same across types, so choose the type based on chewing
 | Wooden or furniture-style | Adult dogs in living spaces, doubling as a side table | Expensive, heavy, harder to clean, and tempting to chew |
 | Heavy-duty metal | Dogs that escape or damage ordinary crates | Heavy and costly; a determined escape attempt can signal stress that needs a training plan, not just a stronger crate |
 
-For a first crate, a wire crate with a divider is the usual pick because it handles growth, chewing and cleaning in one purchase. A plastic crate makes sense if you'll travel a lot.
+For a first crate, a wire crate with a divider is the usual pick because it handles growth, chewing and cleaning in one purchase. A plastic crate makes sense if you'll travel a lot; our [wire vs plastic dog crate comparison](/crate-training/wire-vs-plastic-dog-crate/) goes deeper on chewing, noise, flying and car safety.
 
 ### Features worth checking before you buy
 
