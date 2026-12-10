@@ -133,7 +133,7 @@ Watch, or film, the first few longer absences. Many stressed puppies are quiet, 
 - Peeing or pooping indoors when they're otherwise doing well with potty training
 - Looking worried as soon as you pick up your keys or coat
 
-If you see these, shorten your absences and go back a few steps in the training.
+If you see these, shorten your absences and go back a few steps in the training. Whining while you're home, aimed at you rather than at a closed door, calls for a different approach; see [how to get a puppy to stop whining](/behavior/how-to-stop-puppy-whining/).
 
 **What not to do:** don't scold or punish your puppy when you get home, even if you find a mess. The RSPCA and Blue Cross both say this makes separation problems worse, because your puppy learns to dread your return. The "guilty look" is a response to your mood, not proof they knew it was wrong.
 

@@ -104,7 +104,7 @@ When in doubt with a very young puppy, take them out. An accident in the crate i
 
 ## How long does crate crying last?
 
-With a gradual introduction and their needs met, most puppies cry less each night and are sleeping quietly within one to two weeks. Night potty trips usually fade over the following weeks as bladder control improves.
+With a gradual introduction and their needs met, most puppies cry less each night and are sleeping quietly within one to two weeks. Night potty trips usually fade over the following weeks as bladder control improves. If the whining carries on in the daytime too, our guide to [how to get a puppy to stop whining](/behavior/how-to-stop-puppy-whining/) shows how to tell a need from attention-seeking.
 
 ## When to get help
 
