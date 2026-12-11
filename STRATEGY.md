@@ -45,6 +45,8 @@ New domains get little traffic for the first 3 to 6 months. The fastest route is
 
 - 2026-12-09 (note, not a full review): SE Ranking credits still exhausted (1 failed call), now 11 days of no keyword data. Buying guide published to restore the 70/30 mix (3 of last 10). Crate hub at 3 posts. Owner actions unchanged: add SE Ranking API credits, verify Search Console.
 
+- 2026-12-11 (note, not a full review): SE Ranking credits still exhausted (1 failed call), 13 days without keyword data. Buying guide #5 (puppy harness) restores the 70/30 mix; basic-commands hub at 3 posts. Started a gear sub-cluster (harness -> collar, leash) with good affiliate fit for phase 2. Owner actions unchanged: add SE Ranking API credits, verify Search Console.
+
 ## Content mix decision (2026-11-28)
 
 Owner decision: about 70% how-to and 30% buying-decision guides (`type: buying-guide`). Reason: informational queries lose many clicks to AI answers, while purchase-decision queries keep more clicks and earn far more per visitor once affiliates are added. Buying guides never claim testing or ownership. See AGENT.md "Content mix".

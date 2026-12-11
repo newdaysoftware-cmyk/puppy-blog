@@ -94,7 +94,7 @@ Keep every outing short and let your puppy watch from a distance before anything
 Use the waiting weeks to teach the gear at home, so the first walk is about the outside world and not about the leash.
 
 1. **Fit a collar with an ID tag.** Dogs Trust advises a well-fitted collar with an up-to-date tag even when you use a harness, and current microchip details.
-2. **Add a harness or leash slowly.** Let your puppy wear the harness for a minute or two while eating or playing, then a little longer.
+2. **Add a harness or leash slowly.** Let your puppy wear the harness for a minute or two while eating or playing, then a little longer. Our [puppy harness guide](/basic-commands/best-puppy-harness/) explains which type to buy and how to measure for it.
 3. **Practice leash walking at home.** Walk a few steps in the house or yard with treats, following Dogs Trust's advice to practice indoors first. The AKC warns against pulling or jerking the leash.
 4. **Start a recall game indoors.** Call your puppy's name, reward when they come, and repeat in different rooms.
 5. **Plan a quiet route.** A short loop near home, away from traffic and busy dog areas, is ideal.

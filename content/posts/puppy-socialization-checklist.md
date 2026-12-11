@@ -139,7 +139,7 @@ San Diego Humane's rule for recorded sounds: start very quietly and turn it up o
 
 ### Life skills
 
-The PDSA checklist includes everyday skills too: wearing a collar and harness, short car trips, toilet training on different surfaces and short spells of [being left alone](/behavior/how-long-can-you-leave-a-puppy-alone/). These shape a relaxed adult dog as much as meeting people does.
+The PDSA checklist includes everyday skills too: wearing a collar and [a well-fitted harness](/basic-commands/best-puppy-harness/), short car trips, toilet training on different surfaces and short spells of [being left alone](/behavior/how-long-can-you-leave-a-puppy-alone/). These shape a relaxed adult dog as much as meeting people does.
 
 ## A week-by-week socialization plan
 
