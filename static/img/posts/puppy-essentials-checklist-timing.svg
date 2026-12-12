@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-label="Puppy supplies sorted by when to buy them">
+<rect width="900" height="500" fill="#fff"/>
+<text x="30" y="44" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="bold" fill="#1E2B38">Puppy essentials: what to buy, and when</text>
+<text x="30" y="70" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#55626F">Compiled from AKC, PetMD, ASPCA, Purina and Dogs Trust supply lists</text>
+<rect x="20" y="90" width="270" height="385" rx="12" fill="#EEF4F1"/>
+<rect x="20" y="90" width="270" height="52" rx="12" fill="#17706A"/>
+<rect x="20" y="125" width="270" height="17" fill="#17706A"/>
+<text x="155" y="124" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">Before day one</text>
+<text x="38" y="178" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#17706A">✓</text>
+<text x="62" y="178" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Current food</text>
+<text x="38" y="204" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#17706A">✓</text>
+<text x="62" y="204" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Food + water bowls</text>
+<text x="38" y="230" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#17706A">✓</text>
+<text x="62" y="230" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Crate or pen + divider</text>
+<text x="38" y="256" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#17706A">✓</text>
+<text x="62" y="256" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Gate for stairs</text>
+<text x="38" y="282" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#17706A">✓</text>
+<text x="62" y="282" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Washable bed</text>
+<text x="38" y="308" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#17706A">✓</text>
+<text x="62" y="308" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Flat collar + ID tag</text>
+<text x="38" y="334" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#17706A">✓</text>
+<text x="62" y="334" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">6-ft fixed leash</text>
+<text x="38" y="360" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#17706A">✓</text>
+<text x="62" y="360" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Small training treats</text>
+<text x="38" y="386" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#17706A">✓</text>
+<text x="62" y="386" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">A few safe chew toys</text>
+<text x="38" y="412" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#17706A">✓</text>
+<text x="62" y="412" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Enzymatic cleaner</text>
+<text x="38" y="438" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#17706A">✓</text>
+<text x="62" y="438" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Poop bags</text>
+<rect x="310" y="90" width="270" height="385" rx="12" fill="#F4F8DA"/>
+<rect x="310" y="90" width="270" height="52" rx="12" fill="#1E2B38"/>
+<rect x="310" y="125" width="270" height="17" fill="#1E2B38"/>
+<text x="445" y="124" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">First few weeks</text>
+<text x="328" y="178" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E2B38">✓</text>
+<text x="352" y="178" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Harness (after vet OK</text>
+<text x="352" y="204" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">for walks)</text>
+<text x="328" y="230" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E2B38">✓</text>
+<text x="352" y="230" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Grooming brush</text>
+<text x="328" y="256" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E2B38">✓</text>
+<text x="352" y="256" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Toothbrush (ask vet)</text>
+<text x="328" y="282" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E2B38">✓</text>
+<text x="352" y="282" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Puzzle feeder</text>
+<text x="328" y="308" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E2B38">✓</text>
+<text x="352" y="308" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Treat pouch</text>
+<text x="328" y="334" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E2B38">✓</text>
+<text x="352" y="334" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Long line for recall</text>
+<text x="328" y="360" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E2B38">✓</text>
+<text x="352" y="360" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Car restraint or crate</text>
+<text x="328" y="386" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E2B38">✓</text>
+<text x="352" y="386" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Bigger bed / collar</text>
+<text x="352" y="412" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">as puppy grows</text>
+<rect x="600" y="90" width="270" height="385" rx="12" fill="#F7ECEA"/>
+<rect x="600" y="90" width="270" height="52" rx="12" fill="#9A3B2E"/>
+<rect x="600" y="125" width="270" height="17" fill="#9A3B2E"/>
+<text x="735" y="124" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">Wait or skip</text>
+<text x="618" y="178" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#9A3B2E">✕</text>
+<text x="642" y="178" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Retractable leash</text>
+<text x="618" y="204" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#9A3B2E">✕</text>
+<text x="642" y="204" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Toys with small or</text>
+<text x="642" y="230" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">loose parts</text>
+<text x="618" y="256" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#9A3B2E">✕</text>
+<text x="642" y="256" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Old shoes or clothes</text>
+<text x="642" y="282" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">as toys</text>
+<text x="618" y="308" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#9A3B2E">✕</text>
+<text x="642" y="308" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Expensive first bed</text>
+<text x="618" y="334" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#9A3B2E">✕</text>
+<text x="642" y="334" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Pads (unless no fast</text>
+<text x="642" y="360" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">way outside)</text>
+<text x="618" y="386" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#9A3B2E">✕</text>
+<text x="642" y="386" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Flea/worm products</text>
+<text x="642" y="412" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">without your vet</text>
+</svg>
