@@ -59,7 +59,7 @@ These are the items that show up on most of the lists we reviewed. With these in
 | Leash | A 6-foot fixed leash in nylon or leather | Needed for potty trips in the yard and, later, walks |
 | Training treats | Small treats, or ones easy to break into bites | You start rewarding good choices on day one |
 | Chew toys | A few safe teething chews and a stuffable rubber toy | Gives teeth an outlet besides furniture and hands |
-| Enzymatic cleaner | A pet-specific enzyme cleaner | Removes the urine traces that draw a puppy back to the same spot |
+| Enzymatic cleaner | A pet-specific enzyme cleaner | Removes the urine traces that draw a puppy back to the same spot ([how to clean puppy accidents](/potty-training/puppy-peeing-in-the-house/)) |
 | Poop bags | Any bags, plus a clip-on holder if you like | Needed from the first potty trip |
 
 Two notes on the table. For the crate, buying the adult size with a divider panel saves you a second crate; our guide on [what size crate a puppy needs](/crate-training/what-size-crate-for-puppy/) shows how to measure and set the divider. For food amounts, see [how much to feed a puppy](/puppy-care/how-much-to-feed-a-puppy/), which walks through reading the label by your puppy's expected adult weight.

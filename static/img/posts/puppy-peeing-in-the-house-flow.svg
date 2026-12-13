@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 860" width="900" height="860" role="img" aria-label="What to do when your puppy pees in the house">
+<rect width="900" height="860" fill="#fff"/>
+<defs><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#55626F"/></marker></defs>
+<text x="30" y="46" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="bold" fill="#1E2B38">Puppy peed in the house? What to do next</text>
+<text x="30" y="76" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#55626F">Your reaction depends on whether you caught it happening or found it afterward.</text>
+<rect x="300" y="100" width="300" height="60" rx="10" fill="#17706A" stroke="#17706A" stroke-width="2"/>
+<text x="450.0" y="136" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">Accident in the house</text>
+<path d="M380,160 L235,200" fill="none" stroke="#55626F" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M520,160 L665,200" fill="none" stroke="#55626F" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="60" y="204" width="350" height="60" rx="10" fill="#DDEB55" stroke="#17706A" stroke-width="2"/>
+<text x="235.0" y="240" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E2B38" text-anchor="middle">Caught in the act</text>
+<rect x="60" y="290" width="350" height="70" rx="10" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<text x="235.0" y="320" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E2B38" text-anchor="middle">1. Interrupt gently</text>
+<text x="235.0" y="342" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38" text-anchor="middle">A clap or cheerful noise, not a scare</text>
+<rect x="60" y="386" width="350" height="70" rx="10" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<text x="235.0" y="416" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E2B38" text-anchor="middle">2. Straight to the potty spot</text>
+<text x="235.0" y="438" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38" text-anchor="middle">Carry or leash up and go</text>
+<rect x="60" y="482" width="350" height="70" rx="10" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<text x="235.0" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E2B38" text-anchor="middle">3. Finishes outside?</text>
+<text x="235.0" y="534" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38" text-anchor="middle">Praise and a treat within seconds</text>
+<path d="M235,264 L235,286" fill="none" stroke="#55626F" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M235,360 L235,382" fill="none" stroke="#55626F" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M235,456 L235,478" fill="none" stroke="#55626F" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="490" y="204" width="350" height="60" rx="10" fill="#DDEB55" stroke="#17706A" stroke-width="2"/>
+<text x="665.0" y="240" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E2B38" text-anchor="middle">Found it later</text>
+<rect x="490" y="290" width="350" height="70" rx="10" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<text x="665.0" y="320" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E2B38" text-anchor="middle">1. Say nothing to your puppy</text>
+<text x="665.0" y="342" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38" text-anchor="middle">Scolding now can't be linked to it</text>
+<rect x="490" y="386" width="350" height="70" rx="10" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<text x="665.0" y="416" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E2B38" text-anchor="middle">2. Note the time and place</text>
+<text x="665.0" y="438" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38" text-anchor="middle">Patterns reveal the cause</text>
+<path d="M665,264 L665,286" fill="none" stroke="#55626F" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M665,360 L665,382" fill="none" stroke="#55626F" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="160" y="590" width="580" height="80" rx="10" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<text x="450.0" y="625" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E2B38" text-anchor="middle">Clean it fully with an enzymatic cleaner</text>
+<text x="450.0" y="647" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38" text-anchor="middle">No ammonia, vinegar or steam cleaner. Check old spots with a UV light</text>
+<path d="M235,552 L330,586" fill="none" stroke="#55626F" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M665,456 L600,586" fill="none" stroke="#55626F" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="160" y="700" width="580" height="70" rx="10" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<text x="450.0" y="730" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1E2B38" text-anchor="middle">Then change the plan</text>
+<text x="450.0" y="752" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38" text-anchor="middle">Shorter gaps between trips, smaller space, closer supervision</text>
+<path d="M450,670 L450,696" fill="none" stroke="#55626F" stroke-width="2" marker-end="url(#ar)"/>
+<text x="450" y="812" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#17706A" text-anchor="middle">Suddenly after weeks of being reliable, or still happening on a steady plan?</text>
+<text x="450" y="836" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38" text-anchor="middle">Call your vet to rule out a urinary problem.</text>
+</svg>
