@@ -74,7 +74,7 @@ This is when baby teeth fall out, gums feel sore and your furniture is most at r
 
 Good picks at this stage:
 
-- **Stuffable puppy rubber toys,** filled with soaked kibble or wet food and frozen
+- **Stuffable puppy rubber toys,** filled with soaked kibble or wet food and frozen (see [what to put in a Kong for a puppy](/biting-chewing/what-to-put-in-a-kong-for-a-puppy/) for safe fillings)
 - **Teething rings or toys with raised nubs** that massage the gums
 - **A tougher puppy rubber stick** for larger-breed puppies and strong chewers, which PetMD suggests over the softest puppy toys
 

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" width="900" height="660" role="img" aria-label="How to layer a stuffed puppy toy and four difficulty levels">
+<rect width="900" height="660" fill="#fff"/>
+<defs>
+<clipPath id="toy">
+<path d="M120 140 C100 170 95 205 115 235 C135 262 140 282 125 305 C105 335 110 370 140 395 C165 418 185 450 195 500 L265 500 C275 450 295 418 320 395 C350 370 355 335 335 305 C320 282 325 262 345 235 C365 205 360 170 340 140 Z"/>
+</clipPath>
+</defs>
+<text x="30" y="46" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="bold" fill="#1E2B38">Stuffing a puppy's food toy: layers and levels</text>
+<text x="30" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#55626F">Stand the toy in a mug, wide opening up. Fill from the small hole upward.</text>
+<text x="230" y="118" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E2B38" text-anchor="middle">Wide opening (top)</text>
+<g clip-path="url(#toy)">
+<rect x="90" y="140" width="280" height="62" fill="#DDEB55"/>
+<rect x="90" y="202" width="280" height="118" fill="#A9D3CB"/>
+<rect x="90" y="320" width="280" height="150" fill="#E7D3A8"/>
+<rect x="90" y="470" width="280" height="30" fill="#17706A"/>
+</g>
+<path d="M120 140 C100 170 95 205 115 235 C135 262 140 282 125 305 C105 335 110 370 140 395 C165 418 185 450 195 500 L265 500 C275 450 295 418 320 395 C350 370 355 335 335 305 C320 282 325 262 345 235 C365 205 360 170 340 140 Z" fill="none" stroke="#1E2B38" stroke-width="3"/>
+<circle cx="170" cy="380" r="7" fill="#C49A5A"/><circle cx="215" cy="410" r="7" fill="#C49A5A"/><circle cx="260" cy="372" r="7" fill="#C49A5A"/><circle cx="235" cy="440" r="7" fill="#C49A5A"/><circle cx="190" cy="345" r="7" fill="#C49A5A"/><circle cx="285" cy="345" r="7" fill="#C49A5A"/>
+<circle cx="185" cy="168" r="8" fill="#8A6A2E"/><circle cx="240" cy="178" r="8" fill="#8A6A2E"/><circle cx="285" cy="165" r="8" fill="#8A6A2E"/>
+<text x="230" y="528" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E2B38" text-anchor="middle">Small hole (bottom)</text>
+<g font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">
+<text x="30" y="574" font-weight="bold">4. Top:</text><text x="102" y="574">loose, easy bits so the first lick pays off</text>
+<text x="30" y="598" font-weight="bold">3. Middle:</text><text x="124" y="598">wet puppy food or plain pumpkin</text>
+<text x="30" y="622" font-weight="bold">2. Lower:</text><text x="120" y="622">soaked kibble from today's meals</text>
+<text x="30" y="646" font-weight="bold">1. Plug:</text><text x="106" y="646">a dab of wet food over the small hole</text>
+</g>
+<line x1="410" y1="100" x2="410" y2="620" stroke="#D5DED9" stroke-width="2"/>
+<text x="440" y="118" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#1E2B38">Raise difficulty only after easy wins</text>
+<rect x="440" y="136" width="430" height="100" rx="12" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<circle cx="480" cy="186" r="22" fill="#fff" stroke="#17706A" stroke-width="2"/>
+<text x="480" y="194" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" fill="#17706A" text-anchor="middle">1</text>
+<text x="518" y="166" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E2B38">Loose</text>
+<text x="518" y="190" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">Kibble and small treats that fall</text>
+<text x="518" y="210" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">out when the toy is nudged</text>
+<rect x="440" y="250" width="430" height="100" rx="12" fill="#17706A"/>
+<circle cx="480" cy="300" r="22" fill="#fff"/>
+<text x="480" y="308" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" fill="#17706A" text-anchor="middle">2</text>
+<text x="518" y="280" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#fff">Layered</text>
+<text x="518" y="304" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#fff">Wet and dry layers, packed loosely,</text>
+<text x="518" y="324" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#fff">top layer still easy</text>
+<rect x="440" y="364" width="430" height="100" rx="12" fill="#17706A"/>
+<circle cx="480" cy="414" r="22" fill="#fff"/>
+<text x="480" y="422" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" fill="#17706A" text-anchor="middle">3</text>
+<text x="518" y="394" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#fff">Frozen</text>
+<text x="518" y="418" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#fff">Fill to about 1 inch from the top, freeze,</text>
+<text x="518" y="438" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#fff">then add a fresh, unfrozen top layer</text>
+<rect x="440" y="478" width="430" height="100" rx="12" fill="#DDEB55" stroke="#17706A" stroke-width="2"/>
+<circle cx="480" cy="528" r="22" fill="#fff" stroke="#17706A" stroke-width="2"/>
+<text x="480" y="536" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" fill="#17706A" text-anchor="middle">4</text>
+<text x="518" y="508" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E2B38">Packed tight</text>
+<text x="518" y="532" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">Firmly packed and frozen solid, only</text>
+<text x="518" y="552" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">for experienced older puppies</text>
+<text x="440" y="606" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F">Giving up or chewing the toy in frustration?</text>
+<text x="440" y="626" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F">Drop back a level. Based on KONG and Adopt a Pet guidance.</text>
+</svg>

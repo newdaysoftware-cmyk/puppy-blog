@@ -51,6 +51,8 @@ New domains get little traffic for the first 3 to 6 months. The fastest route is
 
 - 2026-12-13 (note, not a full review): SE Ranking credits still exhausted (1 failed call), 15 days without keyword data. Demoted the 10-week schedule to priority 2 (passed over 3 runs for overlap); with no priority-1 items left, runs now take priority-2 items from the smallest hubs (potty-training now 2 posts). Owner actions unchanged: add SE Ranking API credits, verify Search Console.
 
+- 2026-12-14 (weekly review): SE Ranking credits still exhausted (1 failed call), 16 days without keyword or ranking data; site is 16 days old with 20 posts, all with diagrams. No refresh needed (no data, posts are 1-16 days old). Hub rule now favors biting-chewing, potty-training and schedules (smallest hubs); next buying guide is due by 2026-12-19 when the 12-09 guide leaves the last-10 window. Owner actions unchanged and now the main constraint: add SE Ranking API credits, verify Google Search Console.
+
 ## Content mix decision (2026-11-28)
 
 Owner decision: about 70% how-to and 30% buying-decision guides (`type: buying-guide`). Reason: informational queries lose many clicks to AI answers, while purchase-decision queries keep more clicks and earn far more per visitor once affiliates are added. Buying guides never claim testing or ownership. See AGENT.md "Content mix".
