@@ -121,7 +121,7 @@ If accidents are frequent, go back a step for a week or two. This is the plan th
 2. **Go to the same spot on leash and wait up to 5 minutes.** If nothing happens, both VCA and Chewy say to bring your puppy in and supervise closely (Chewy suggests a short crate rest of 10 to 20 minutes), then try again.
 3. **Reward instantly**, then give a few minutes of outdoor play so going outside doesn't always mean fun is over, as PetMD recommends.
 4. **Limit freedom to one or two rooms** where you can see your puppy, as the AKC and ASPCA advise. Use a crate or pen when you can't watch, or keep your puppy on a leash beside you.
-5. **Learn the warning signs.** Sniffing, circling, pacing, hunching, squatting, waiting at the door or a sudden change in activity all mean "outside, now," according to the AKC and PetMD.
+5. **Learn the warning signs.** Sniffing, circling, pacing, hunching, squatting, waiting at the door or a sudden change in activity all mean "outside, now," according to the AKC and PetMD. If your puppy's signals are easy to miss, you can [teach them to ring a bell at the door](/potty-training/how-to-bell-train-a-puppy/).
 6. **Expand freedom slowly.** VCA's guideline is to wait for a long stretch without mistakes, on the order of 8 to 12 weeks, before giving more space. Add one room at a time, supervised at first.
 
 For timing by age, our [puppy bladder chart](/potty-training/how-long-can-a-puppy-hold-its-bladder/) shows how long puppies can realistically wait, and the [8-week-old puppy schedule](/puppy-schedules/8-week-old-puppy-schedule/) shows how the trips fit into a full day. If accidents happen while you're away, see [how long you can leave a puppy alone](/behavior/how-long-can-you-leave-a-puppy-alone/).

@@ -95,7 +95,7 @@ Here's how to turn bladder limits into a plan:
 1. **Start with your puppy's age row in the chart** and use the *awake* column as your base interval.
 2. **Add event-based trips**: after every nap, meal, drink, play session and crate period.
 3. **Go to the same spot every time**, on leash, and reward within a second or two of them finishing.
-4. **Supervise or confine in between.** Accidents mostly happen when a puppy wanders off unseen.
+4. **Supervise or confine in between.** Accidents mostly happen when a puppy wanders off unseen. As control improves, [bell training](/potty-training/how-to-bell-train-a-puppy/) gives your puppy a clear way to ask between scheduled trips.
 5. **Track accidents for a few days.** If they cluster at a certain time, add a break just before it. Our guide to a [puppy peeing in the house](/potty-training/puppy-peeing-in-the-house/) shows how to read where and when accidents happen, and how to clean so they don't repeat.
 
 For a full day with sample times, see our [8-week-old puppy schedule](/puppy-schedules/8-week-old-puppy-schedule/).
