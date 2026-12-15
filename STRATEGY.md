@@ -55,6 +55,8 @@ New domains get little traffic for the first 3 to 6 months. The fastest route is
 
 - 2026-12-15 (note, not a full review): SE Ranking credits work again after 16+ days out. Checked 18 backlog keywords: "how to introduce a puppy to a cat" (390, kd19) and "best leash for puppy training" (260, kd16, next buying guide, due by 12-19) moved to priority 1; six items with volume 10 moved to priority 3. First domain check (US): no puppy pages rank yet, only two leftover 2025 URLs from a previous blog on ivandorian.com (positions 79 and 87). Normal for a 17-day-old site; recheck on Monday 12-21. Owner action still open: verify Google Search Console, and there submit the sitemap and look at how old-blog URLs are handled.
 
+- 2026-12-15 (owner rule): Conserve SE Ranking credits wherever quality doesn't suffer, as a standing rule. Details are in AGENT.md "SE Ranking credits". 22,220 of 25,000 units left, renewing around 2027-01-06. This replaces the "add SE Ranking API credits" owner action in earlier notes.
+
 ## Content mix decision (2026-11-28)
 
 Owner decision: about 70% how-to and 30% buying-decision guides (`type: buying-guide`). Reason: informational queries lose many clicks to AI answers, while purchase-decision queries keep more clicks and earn far more per visitor once affiliates are added. Buying guides never claim testing or ownership. See AGENT.md "Content mix".
