@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-label="Chart of training leash lengths recommended by seven sources" font-family="DejaVu Sans, Arial, sans-serif" fill="#1E2B38">
+<rect width="900" height="560" fill="#fff"/>
+<text x="30" y="44" font-size="24" font-weight="bold">How long should a puppy training leash be?</text>
+<text x="30" y="72" font-size="15" fill="#55626F">Everyday leash length recommended by each source, in feet</text>
+<rect x="442" y="96" width="32" height="372" fill="#DDEB55" opacity="0.6"/>
+<line x1="250" y1="124" x2="250" y2="468" stroke="#D5DEDA" stroke-width="1"/><text x="250" y="116" font-size="15" font-weight="normal" text-anchor="middle">2 ft</text>
+<line x1="354" y1="124" x2="354" y2="468" stroke="#D5DEDA" stroke-width="1"/><text x="354" y="116" font-size="15" font-weight="normal" text-anchor="middle">4 ft</text>
+<line x1="458" y1="124" x2="458" y2="468" stroke="#D5DEDA" stroke-width="1"/><text x="458" y="116" font-size="15" font-weight="bold" text-anchor="middle">6 ft</text>
+<line x1="562" y1="124" x2="562" y2="468" stroke="#D5DEDA" stroke-width="1"/><text x="562" y="116" font-size="15" font-weight="normal" text-anchor="middle">8 ft</text>
+<line x1="666" y1="124" x2="666" y2="468" stroke="#D5DEDA" stroke-width="1"/><text x="666" y="116" font-size="15" font-weight="normal" text-anchor="middle">10 ft</text>
+<text x="30" y="155" font-size="16">AKC, puppy page</text>
+<circle cx="354" cy="150" r="11" fill="#17706A"/>
+<text x="695" y="155" font-size="15" font-weight="bold">4 ft</text>
+<text x="30" y="203" font-size="16">AKC, leash guide</text>
+<rect x="343" y="187" width="126" height="22" rx="11" fill="#17706A"/>
+<text x="695" y="203" font-size="15" font-weight="bold">4 to 6 ft</text>
+<text x="30" y="251" font-size="16">Whole Dog Journal</text>
+<rect x="343" y="235" width="126" height="22" rx="11" fill="#17706A"/>
+<text x="695" y="251" font-size="15" font-weight="bold">4 to 6 ft</text>
+<text x="30" y="299" font-size="16">PetMD (city walks)</text>
+<circle cx="354" cy="294" r="11" fill="#17706A"/><circle cx="458" cy="294" r="11" fill="#17706A"/>
+<text x="695" y="299" font-size="15" font-weight="bold">4 or 6 ft</text>
+<text x="30" y="347" font-size="16">Hill's</text>
+<circle cx="354" cy="342" r="7" fill="#17706A"/><circle cx="458" cy="342" r="11" fill="#17706A"/>
+<text x="695" y="347" font-size="15" font-weight="bold">6 ft (4 for tall pups)</text>
+<text x="30" y="395" font-size="16">RSPCA Australia</text>
+<circle cx="487" cy="390" r="11" fill="#17706A"/>
+<text x="695" y="395" font-size="15" font-weight="bold">about 6.5 ft (2 m)</text>
+<text x="30" y="443" font-size="16">VCA</text>
+<rect x="447" y="427" width="230" height="22" rx="11" fill="#17706A"/>
+<text x="695" y="443" font-size="15" font-weight="bold">6 to 10 ft</text>
+<rect x="30" y="486" width="840" height="50" rx="12" fill="#EEF4F1"/><text x="450" y="517" font-size="16" font-weight="bold" text-anchor="middle">Buying just one? A 6-foot leash fits the most advice, and you can gather it up.</text></svg>

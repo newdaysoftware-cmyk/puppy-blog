@@ -82,7 +82,7 @@ Harnesses differ in where the leash clips on and how they go over the body. Here
 | Over-the-head | Slips over the head, buckles around the ribs | Widely available; many dogs accept it | Needs a gradual introduction for head-shy puppies |
 | Mesh or vest | Fabric panel instead of straps | Warm weather; breathable | Mesh can chafe and is less durable (AKC) |
 
-For most puppies, a **dual-clip harness** is the most versatile buy. The AKC suggests starting on the front clip when teaching a dog to wear a harness and switching to the back clip as the dog becomes more reliable. The RSPCA goes a step further for persistent pullers: a double-ended leash, one end on the front ring and one on the back, walking from the back and using the front only to turn your puppy.
+For most puppies, a **dual-clip harness** is the most versatile buy. The AKC suggests starting on the front clip when teaching a dog to wear a harness and switching to the back clip as the dog becomes more reliable. The RSPCA goes a step further for persistent pullers: a double-ended leash, one end on the front ring and one on the back, walking from the back and using the front only to turn your puppy. Our guide to the [right leash length, width and clip for a puppy](/basic-commands/best-leash-for-puppy-training/) covers the everyday option.
 
 **Types to skip for a young puppy:**
 

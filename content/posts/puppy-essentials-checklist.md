@@ -56,7 +56,7 @@ These are the items that show up on most of the lists we reviewed. With these in
 | Crate, pen or gate | A crate sized for the adult dog with a divider, or a pen; a pressure- or hardware-mounted gate for stairs and off-limits rooms | Gives your puppy a safe place to nap and you a way to supervise |
 | Bed | Washable and chew-resistant, big enough to lie flat out | Accidents and chewing happen in week one |
 | Flat collar and ID tag | Adjustable buckle collar; tag with at least your name and phone number | Required in many places, and your puppy's best way home if lost |
-| Leash | A 6-foot fixed leash in nylon or leather | Needed for potty trips in the yard and, later, walks |
+| Leash | A 6-foot fixed leash in nylon or leather ([how to pick the width and clip](/basic-commands/best-leash-for-puppy-training/)) | Needed for potty trips in the yard and, later, walks |
 | Training treats | Small treats, or ones easy to break into bites | You start rewarding good choices on day one |
 | Chew toys | A few safe teething chews and a stuffable rubber toy | Gives teeth an outlet besides furniture and hands |
 | Enzymatic cleaner | A pet-specific enzyme cleaner | Removes the urine traces that draw a puppy back to the same spot ([how to clean puppy accidents](/potty-training/puppy-peeing-in-the-house/)) |
