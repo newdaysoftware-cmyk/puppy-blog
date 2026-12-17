@@ -134,7 +134,7 @@ San Diego Humane's rule for recorded sounds: start very quietly and turn it up o
 | Calm, vaccinated adult dogs | One known dog, on a playdate at home or in a private yard |
 | Puppies of other sizes | A well-run puppy class (see below) |
 | Dogs passing on leash | Watch from across the street, treat for calm looks |
-| Cats | A dog-savvy cat, with a gate between them |
+| Cats | A dog-savvy cat, with a gate between them (see [how to introduce a puppy to a cat](/behavior/how-to-introduce-a-puppy-to-a-cat/)) |
 | Birds, squirrels, livestock | Watch from a distance on a short outing |
 
 ### Life skills

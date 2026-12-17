@@ -57,6 +57,8 @@ New domains get little traffic for the first 3 to 6 months. The fastest route is
 
 - 2026-12-15 (owner rule): Conserve SE Ranking credits wherever quality doesn't suffer, as a standing rule. Details are in AGENT.md "SE Ranking credits". 22,220 of 25,000 units left, renewing around 2027-01-06. This replaces the "add SE Ranking API credits" owner action in earlier notes.
 
+- 2026-12-17 (note, not a full review): Priority 1 had run out, so the two easiest checked keywords moved up: "how much is puppy training" (660, kd7) and "how often should i bathe my puppy" (590, kd6). Behavior now has 5 posts, so tie-breaks favor the other hubs.
+
 ## Content mix decision (2026-11-28)
 
 Owner decision: about 70% how-to and 30% buying-decision guides (`type: buying-guide`). Reason: informational queries lose many clicks to AI answers, while purchase-decision queries keep more clicks and earn far more per visitor once affiliates are added. Buying guides never claim testing or ownership. See AGENT.md "Content mix".
