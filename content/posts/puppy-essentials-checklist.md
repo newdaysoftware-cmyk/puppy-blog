@@ -69,7 +69,7 @@ Two notes on the table. For the crate, buying the adult size with a divider pane
 These items help, but you can buy them once you know your puppy's size, coat and habits.
 
 - **A harness.** It spares your puppy's throat on walks, and AKC and PetMD both recommend one. Walks beyond your own yard wait until your vet says vaccinations allow it, so you can buy it after the first vet visit; see our [puppy harness guide](/basic-commands/best-puppy-harness/) for sizing.
-- **Grooming tools.** Purina's list starts with a brush, an occasional shampoo and a nail trimmer for short coats, and adds more brushes, combs and possibly haircuts for long coats. Ask your vet or groomer which brush suits the coat before buying.
+- **Grooming tools.** Purina's list starts with a brush, an occasional dog shampoo (most puppies need [a bath only about monthly or less](/puppy-care/how-often-to-bathe-a-puppy/)) and a nail trimmer for short coats, and adds more brushes, combs and possibly haircuts for long coats. Ask your vet or groomer which brush suits the coat before buying.
 - **Dental care.** A dog toothbrush or finger brush appears on the AKC list; Purina suggests discussing dental care with your vet first.
 - **Puzzle feeders and enrichment toys.** The ASPCA and Dogs Trust both list food puzzles and slow feeders; they are easy to add once your puppy settles in.
 - **A treat pouch and a long line.** The ASPCA suggests a 15- to 20-foot cotton long line for recall practice, which only makes sense once basic training has started.
