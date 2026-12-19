@@ -164,7 +164,7 @@ Safe options include carrying your puppy or using a stroller, inviting visitors 
 
 A good puppy class covers several checklist categories at once: new people, other puppies, new surfaces and short training sessions. AVSAB says puppies can start as early as 7 to 8 weeks if they've had at least one set of vaccines at least 7 days before the first class and a first deworming, and stay up to date afterward.
 
-VCA suggests looking for classes that require vaccinations and parasite checks, ask that puppies have been in their new home for at least 10 days, send sick puppies home and use a room that is easy to clean. Skip any class that uses punishment or lets one puppy keep overwhelming another.
+VCA suggests looking for classes that require vaccinations and parasite checks, ask that puppies have been in their new home for at least 10 days, send sick puppies home and use a room that is easy to clean. Skip any class that uses punishment or lets one puppy keep overwhelming another. If you're weighing a class against private lessons, our guide to [how much puppy training costs](/basic-commands/how-much-is-puppy-training/) compares prices and the cost per hour of each.
 
 ## What not to do
 
