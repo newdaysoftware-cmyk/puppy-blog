@@ -130,6 +130,6 @@ Supplies are only half of the preparation. The sources add these steps:
 
 1. **Choose a vet** close to home and find out who handles after-hours emergencies (Purina, Dogs Trust).
 2. **Check the microchip details.** Ask the breeder or shelter for the microchip registration and update it with your contact information (Dogs Trust, PetMD).
-3. **Puppy-proof the main rooms.** Move chewable items out of reach, secure or cover electrical cords, lock away chemicals and medications, and check your houseplants against the ASPCA's toxic plant list (PetMD, Dogs Trust).
+3. **Puppy-proof the main rooms.** Our [room-by-room puppy-proofing checklist](/puppy-care/how-to-puppy-proof-your-home/) has the details: move chewable items out of reach, secure or cover electrical cords, lock away chemicals and medications, and check your houseplants against the ASPCA's toxic plant list (PetMD, Dogs Trust).
 4. **Set up the resting spots.** Dogs Trust suggests more than one: one near the door you'll use for potty trips and others in quiet corners away from busy areas.
 5. **Plan the first days.** Decide who will cover potty breaks and how you'll introduce alone time, so you aren't improvising in week one.

@@ -78,7 +78,7 @@ So treat any number as the outer edge. The time your puppy can manage *today* is
 
 Every welfare charity in our sources says the same thing: start with a few minutes while you're still at home, and build up slowly. Blue Cross and Dogs Trust both suggest a baby gate rather than a closed door, because your puppy can still see and hear you.
 
-1. **Set up a safe spot.** A pen, a puppy-proofed room behind a gate, or a crate your puppy already likes. Add a bed and a safe chew. If you're still buying a crate, check [what size crate a puppy needs](/crate-training/what-size-crate-for-puppy/).
+1. **Set up a safe spot.** A pen, a [puppy-proofed room](/puppy-care/how-to-puppy-proof-your-home/) behind a gate, or a crate your puppy already likes. Add a bed and a safe chew. If you're still buying a crate, check [what size crate a puppy needs](/crate-training/what-size-crate-for-puppy/).
 2. **Practice the spot while you're there.** Feed meals and give a stuffed chew in it with you nearby, so it becomes a good place rather than a "you're leaving" signal. Blue Cross warns against using it only when you go out.
 3. **Step behind the gate for a few minutes.** Stay in sight and earshot and carry on with chores. Then open the gate calmly.
 4. **Go out of sight inside the house.** Build up gradually until your puppy rests for about 30 minutes while you're in another room, the figure Blue Cross uses.
