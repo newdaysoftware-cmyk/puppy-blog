@@ -93,7 +93,7 @@ If your puppy cries after being put to bed, our guide on [puppy crying in the cr
 
 ## Fitting in training at eight weeks
 
-You can start training on the first day, as long as you keep it short and fun. Two or three sessions of two to five minutes each are plenty. Good first skills are:
+You can start training on the first day, as long as you keep it short and fun. Two or three sessions of two to five minutes each are plenty, and our guide on [how to teach a puppy](/basic-commands/how-to-teach-a-puppy/) explains the lure, mark and reward method behind every cue. Good first skills are:
 
 - **Name recognition.** Say their name once, reward the moment they look at you.
 - **Potty on cue.** Say a word such as "go potty" while they are going, then reward. Over weeks, the word starts to prompt the behavior.

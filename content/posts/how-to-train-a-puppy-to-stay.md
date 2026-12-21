@@ -49,7 +49,7 @@ The good news is that stay is one of the easiest cues to teach well, as long as 
 
 ## When can a puppy start learning to stay?
 
-You can start as soon as your puppy comes home, usually around 8 weeks old. The American Kennel Club and Battersea both say training can begin from day one, and Battersea notes that your puppy doesn't need a polished sit or down before you start the very first stage.
+You can start as soon as your puppy comes home, usually around 8 weeks old. The American Kennel Club and Battersea both say training can begin from day one, and Battersea notes that your puppy doesn't need a polished sit or down before you start the very first stage. If you're new to marker words and fading a lure, start with our guide on [how to teach a puppy](/basic-commands/how-to-teach-a-puppy/) any new cue.
 
 What changes with age is how long your puppy can concentrate. Preventive Vet recommends sessions of just a few minutes for puppies, and the AKC's puppy guide suggests 5 to 10 minutes at most, ending on a success. Two or three short sessions spread through the day beat one long one, and fit easily into a [daily puppy routine](/puppy-schedules/8-week-old-puppy-schedule/).
 

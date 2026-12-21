@@ -63,6 +63,8 @@ New domains get little traffic for the first 3 to 6 months. The fastest route is
 
 - 2026-12-20 (note, not a full review): Puppy-proofing guide published (puppy-care now 5 posts). Only one priority-1 item left ('how to teach puppy', 720, kd12); the 12-21 review should promote the next items. Holiday-timely sections are worth adding where natural in December.
 
+- 2026-12-21 (weekly review): SE Ranking credits used up again (domain check failed; 22,220 units were left on 12-15, so likely spent by the owner's other projects), so still no ranking data; site is 23 days old with 27 posts. No refresh needed yet. Promoted nipping (590, kd21) and the 12-week schedule (260, kd14, schedules is the smallest hub at 2) to priority 1; the 12-23 run must be a buying guide (puzzle toys is the only checked one). Owner actions: verify Google Search Console (free ranking data, no credits) and check the SE Ranking allowance before the ~2027-01-06 renewal.
+
 ## Content mix decision (2026-11-28)
 
 Owner decision: about 70% how-to and 30% buying-decision guides (`type: buying-guide`). Reason: informational queries lose many clicks to AI answers, while purchase-decision queries keep more clicks and earn far more per visitor once affiliates are added. Buying guides never claim testing or ownership. See AGENT.md "Content mix".
