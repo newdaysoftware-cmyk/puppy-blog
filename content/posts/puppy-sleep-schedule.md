@@ -88,7 +88,7 @@ The fix is the same each time: a quiet potty break, then a chew in the crate or 
 
 ## Sample puppy sleep schedules by age
 
-These are examples to adapt, not rules. Shift every time to fit your household, and keep the order the same from day to day.
+These are examples to adapt, not rules. Shift every time to fit your household, and keep the order the same from day to day. For a full hour-by-hour day at three months, including meals and potty breaks, see our [12-week-old puppy schedule](/puppy-schedules/12-week-old-puppy-schedule/).
 
 ### 8 to 12 weeks
 

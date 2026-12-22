@@ -128,4 +128,4 @@ Build alone time up gradually, starting with a few minutes while you are still i
 
 ## How the schedule changes as your puppy grows
 
-The loop stays the same, but the gaps get longer. Around 10 to 12 weeks, most puppies can manage a little longer between potty breaks, and many move to three meals a day. By four to six months, naps get fewer, night wake-ups usually disappear, and training sessions can be longer. Adjust one thing at a time and watch for accidents as your signal that you've stretched too far.
+The loop stays the same, but the gaps get longer. Around 10 to 12 weeks, most puppies can manage a little longer between potty breaks, and many move to three meals a day; our [12-week-old puppy schedule](/puppy-schedules/12-week-old-puppy-schedule/) shows a sample day for that stage. By four to six months, naps get fewer, night wake-ups usually disappear, and training sessions can be longer. Adjust one thing at a time and watch for accidents as your signal that you've stretched too far.
