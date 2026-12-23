@@ -71,7 +71,7 @@ These items help, but you can buy them once you know your puppy's size, coat and
 - **A harness.** It spares your puppy's throat on walks, and AKC and PetMD both recommend one. Walks beyond your own yard wait until your vet says vaccinations allow it, so you can buy it after the first vet visit; see our [puppy harness guide](/basic-commands/best-puppy-harness/) for sizing.
 - **Grooming tools.** Purina's list starts with a brush, an occasional dog shampoo (most puppies need [a bath only about monthly or less](/puppy-care/how-often-to-bathe-a-puppy/)) and a nail trimmer for short coats, and adds more brushes, combs and possibly haircuts for long coats. Ask your vet or groomer which brush suits the coat before buying.
 - **Dental care.** A dog toothbrush or finger brush appears on the AKC list; Purina suggests discussing dental care with your vet first.
-- **Puzzle feeders and enrichment toys.** The ASPCA and Dogs Trust both list food puzzles and slow feeders; they are easy to add once your puppy settles in.
+- **Puzzle feeders and enrichment toys.** The ASPCA and Dogs Trust both list food puzzles and slow feeders; they are easy to add once your puppy settles in. Our [puppy puzzle toy guide](/behavior/best-puzzle-toys-for-puppies/) explains which type to start with.
 - **A treat pouch and a long line.** The ASPCA suggests a 15- to 20-foot cotton long line for recall practice, which only makes sense once basic training has started.
 - **Travel gear.** Dogs Trust lists a puppy car restraint or car crate, and PetMD mentions collapsible bowls for trips.
 - **A winter coat**, only if your puppy's coat or your climate calls for one (Dogs Trust lists one "if needed").

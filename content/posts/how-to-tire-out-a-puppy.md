@@ -85,7 +85,7 @@ Easy ways to start:
 
 ### Food puzzles
 
-Turning some of each meal into a job is one of the simplest changes you can make. Choose puzzle feeders, lick mats or stuffable rubber toys sized for your puppy, start with the easiest setting so they win quickly, and supervise. PetMD's vet-reviewed guide notes that an advanced puzzle can frustrate a puppy, and that puppy versions are made with fewer small parts that could break off. Our guide to [the best chew toys for puppies](/biting-chewing/best-chew-toys-for-puppies/) covers safe sizes and materials for stuffable toys, and [what to put in a Kong for a puppy](/biting-chewing/what-to-put-in-a-kong-for-a-puppy/) covers safe fillings and how to layer them.
+Turning some of each meal into a job is one of the simplest changes you can make. Choose puzzle feeders, lick mats or stuffable rubber toys sized for your puppy (our guide to [puzzle toys for puppies](/behavior/best-puzzle-toys-for-puppies/) compares the types and which to buy first), start with the easiest setting so they win quickly, and supervise. PetMD's vet-reviewed guide notes that an advanced puzzle can frustrate a puppy, and that puppy versions are made with fewer small parts that could break off. Our guide to [the best chew toys for puppies](/biting-chewing/best-chew-toys-for-puppies/) covers safe sizes and materials for stuffable toys, and [what to put in a Kong for a puppy](/biting-chewing/what-to-put-in-a-kong-for-a-puppy/) covers safe fillings and how to layer them.
 
 ### Short training sessions
 

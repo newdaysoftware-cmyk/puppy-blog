@@ -67,6 +67,8 @@ New domains get little traffic for the first 3 to 6 months. The fastest route is
 
 - 2026-12-22 (note, not a full review): 12-week schedule published (schedules hub now 3). The 12-23 run must be a buying guide (12-12 leaves the last-10 window; puzzle toys is the only checked one, nipping stays next for how-tos). Age series (8/12-week) is now live; 16-week added at priority 3 pending demand data.
 
+- 2026-12-23 (note, not a full review): Puzzle-toy buying guide published (behavior hub now 6). No checked buying-guide topics remain, and the 12-26 run must be a buying guide (12-16 leaves the last-10 window): pick from the priority-2 buying guides (playpen vs crate, large-breed puppy food) and, if credits allow, check them in one batch call first. Nipping (590, kd21) is the next how-to.
+
 ## Content mix decision (2026-11-28)
 
 Owner decision: about 70% how-to and 30% buying-decision guides (`type: buying-guide`). Reason: informational queries lose many clicks to AI answers, while purchase-decision queries keep more clicks and earn far more per visitor once affiliates are added. Buying guides never claim testing or ownership. See AGENT.md "Content mix".
