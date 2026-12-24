@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="Five stages from indoor pad to outdoor grass, each with a test for when to move on" font-family="DejaVu Sans, Arial, sans-serif" fill="#1E2B38">
+<rect width="900" height="600" fill="#fff"/>
+<text x="30" y="46" font-size="24" font-weight="bold">From pad to grass in five stages</text>
+<text x="30" y="74" font-size="15" fill="#55626F">Move on only when the test is met. Accidents? Go back one stage.</text>
+<g font-size="15">
+<rect x="30" y="100" width="840" height="78" rx="12" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<circle cx="72" cy="139" r="24" fill="#17706A"/><text x="72" y="146" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="112" y="132" font-size="18" font-weight="bold">Fixed pad, cue taught</text><text x="112" y="158">Pad in one spot; say "go potty" each time.</text>
+<text x="560" y="132" font-weight="bold" fill="#17706A">Move on when:</text><text x="560" y="158">goes to the pad without help</text>
+<rect x="30" y="192" width="840" height="78" rx="12" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<circle cx="72" cy="231" r="24" fill="#17706A"/><text x="72" y="238" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="112" y="224" font-size="18" font-weight="bold">Walk the pad to the door</text><text x="112" y="250">A foot or two closer each day.</text>
+<text x="560" y="224" font-weight="bold" fill="#17706A">Move on when:</text><text x="560" y="250">finds it at the door every time</text>
+<rect x="30" y="284" width="840" height="78" rx="12" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<circle cx="72" cy="323" r="24" fill="#17706A"/><text x="72" y="330" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="112" y="316" font-size="18" font-weight="bold">Pad just outside</text><text x="112" y="342">Open the door when your puppy heads there.</text>
+<text x="560" y="316" font-weight="bold" fill="#17706A">Move on when:</text><text x="560" y="342">uses the outdoor pad reliably</text>
+<rect x="30" y="376" width="840" height="78" rx="12" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<circle cx="72" cy="415" r="24" fill="#17706A"/><text x="72" y="422" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<text x="112" y="408" font-size="18" font-weight="bold">Pad on the potty spot, smaller</text><text x="112" y="434">Move to the grass patch; shrink the pad.</text>
+<text x="560" y="408" font-weight="bold" fill="#17706A">Move on when:</text><text x="560" y="434">goes on a small scrap of pad</text>
+<rect x="30" y="468" width="840" height="78" rx="12" fill="#DDEB55" stroke="#1E2B38" stroke-width="2"/>
+<circle cx="72" cy="507" r="24" fill="#1E2B38"/><text x="72" y="514" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">5</text>
+<text x="112" y="500" font-size="18" font-weight="bold">Bare ground</text><text x="112" y="526">No pad; frequent trips, big rewards outside.</text>
+<text x="560" y="500" font-weight="bold">Then:</text><text x="560" y="526">gather and remove indoor pads</text>
+</g>
+<text x="30" y="580" font-size="14" fill="#55626F">Stages based on AKC, Preventive Vet and Adopt a Pet guidance.</text>
+</svg>

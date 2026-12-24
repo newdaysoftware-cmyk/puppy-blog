@@ -69,6 +69,8 @@ New domains get little traffic for the first 3 to 6 months. The fastest route is
 
 - 2026-12-23 (note, not a full review): Puzzle-toy buying guide published (behavior hub now 6). No checked buying-guide topics remain, and the 12-26 run must be a buying guide (12-16 leaves the last-10 window): pick from the priority-2 buying guides (playpen vs crate, large-breed puppy food) and, if credits allow, check them in one batch call first. Nipping (590, kd21) is the next how-to.
 
+- 2026-12-24 (note, not a full review): Nipping (priority 1) merged into the biting guide as a new section rather than a separate post: its SERP is the same puppy-biting pages, so two pages would compete. Rule of thumb going forward: before writing a close variant of an existing post, check whether the top results overlap; if they do, expand the existing post. Pads guide published (potty hub now 4). Buying guide due by the 12-27 run at the latest (12-16 leaves the last-10 window after the 12-26 post): candidates are playpen vs crate, large-breed puppy food and the new 'best puppy pads' (pairs with today's guide); none has volume data yet.
+
 ## Content mix decision (2026-11-28)
 
 Owner decision: about 70% how-to and 30% buying-decision guides (`type: buying-guide`). Reason: informational queries lose many clicks to AI answers, while purchase-decision queries keep more clicks and earn far more per visitor once affiliates are added. Buying guides never claim testing or ownership. See AGENT.md "Content mix".

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-label="Overhead diagram of a puppy pen with a bed zone, a middle zone for water and toys, and a pad zone at the far end" font-family="DejaVu Sans, Arial, sans-serif" fill="#1E2B38">
+<rect width="900" height="560" fill="#fff"/>
+<text x="30" y="46" font-size="24" font-weight="bold">A pen set up for pad training (seen from above)</text>
+<text x="30" y="74" font-size="15" fill="#55626F">Sleep at one end, potty at the other. Same layout every day.</text>
+<rect x="30" y="100" width="840" height="300" rx="14" fill="#EEF4F1" stroke="#17706A" stroke-width="4" stroke-dasharray="14 8"/>
+<rect x="60" y="130" width="230" height="240" rx="12" fill="#17706A"/>
+<g fill="#fff" text-anchor="middle"><text x="175" y="200" font-size="20" font-weight="bold">Bed zone</text><text x="175" y="236" font-size="15">Open crate or bed</text><text x="175" y="260" font-size="15">Chew toy</text><text x="175" y="284" font-size="15">Puppies avoid</text><text x="175" y="306" font-size="15">soiling here</text></g>
+<rect x="335" y="130" width="230" height="240" rx="12" fill="#fff" stroke="#1E2B38" stroke-width="2"/>
+<g text-anchor="middle"><text x="450" y="200" font-size="20" font-weight="bold">Middle</text><text x="450" y="236" font-size="15">Water bowl</text><text x="450" y="260" font-size="15">A safe toy or two</text><text x="450" y="284" font-size="15">Room to move</text></g>
+<rect x="610" y="130" width="230" height="240" rx="12" fill="#DDEB55" stroke="#1E2B38" stroke-width="2"/>
+<g text-anchor="middle"><text x="725" y="200" font-size="20" font-weight="bold">Pad zone</text><text x="725" y="236" font-size="15">Largest pad you can fit</text><text x="725" y="260" font-size="15">or a turf tray</text><text x="725" y="284" font-size="15">Never moved while</text><text x="725" y="306" font-size="15">your puppy is learning</text></g>
+<text x="30" y="440" font-size="18" font-weight="bold" fill="#17706A">Keep out of the pen and nearby:</text>
+<text x="30" y="470" font-size="15">• No pad inside the crate: it teaches going where your puppy sleeps.</text>
+<text x="30" y="496" font-size="15">• No small rugs, bath mats or towels: they feel like pads.</text>
+<text x="30" y="522" font-size="15">• Treats go in a jar next to the pen, out of reach, so you can reward on the spot.</text>
+</svg>

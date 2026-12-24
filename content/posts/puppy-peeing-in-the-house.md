@@ -104,7 +104,7 @@ Look at *where* and *when* the accidents happen. A few days of noting the time a
 | Within minutes of coming back inside | Puppy didn't finish outside, or the trip felt like the end of fun | Wait up to 5 minutes outside; if nothing happens, come in and supervise closely, then try again. Play outdoors for a bit after they go |
 | The same spot again and again | Old urine smell left behind | Enzymatic clean, then block or cover the spot for a while |
 | In a spare room or behind the couch | Too much unsupervised freedom | Shrink the space with gates and closed doors (see below) |
-| On rugs, mats or pads | Soft surfaces feel like a legitimate option | Roll up rugs temporarily; if using pads, keep one fixed spot |
+| On rugs, mats or pads | Soft surfaces feel like a legitimate option | Roll up rugs temporarily; if using pads, keep one fixed spot ([pad setup](/potty-training/how-to-potty-train-a-puppy-on-pads/)) |
 | In the crate or pen while you're out | Left longer than they can hold it | Shorten absences or arrange a midday break |
 | During greetings, with crouching or wriggling | Excitement or submissive urination | Calm greetings (see below); this isn't a house-training failure |
 | Suddenly, after weeks of being reliable | Regression or a medical problem | Check for recent changes, and call your vet |

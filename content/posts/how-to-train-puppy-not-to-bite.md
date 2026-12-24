@@ -3,10 +3,11 @@ title: "How to Train Your Puppy Not to Bite: A Calm, Step-by-Step Plan"
 seo_title: "How to Train Your Puppy Not to Bite (7 Steps That Work)"
 slug: how-to-train-puppy-not-to-bite
 image: /static/img/posts/how-to-train-puppy-not-to-bite-cover.png
-description: "How to train your puppy not to bite: why puppies mouth, how to teach a soft mouth, a 7-step redirection plan, what to avoid and when to get help."
+description: "How to train your puppy not to bite: why puppies mouth, a 7-step plan, fixes for nipping at feet, clothes and hands, what to avoid and when to get help."
 category: biting-chewing
 keyword: how to train your puppy not to bite
 date: 2026-11-28
+updated: 2026-12-24
 quick_answer: "Puppy biting is normal play, so the goal is to teach a softer mouth and then better choices, not to punish it. Give your puppy a toy to bite instead of you, calmly end play the moment teeth land on skin, prevent overtiredness with naps, and reward calm behavior. With daily consistency, most puppies bite much less by 5 to 6 months."
 faq:
   - q: Is it normal for my puppy to bite me all the time?
@@ -17,6 +18,8 @@ faq:
     a: Evening "witching hour" biting is usually a sign of an overtired or overstimulated puppy. Young puppies need a lot of sleep, and when they miss naps they get mouthier, not calmer. Bring in a nap before the evening rush and offer a chew in a quiet space.
   - q: Can puppy classes help with biting?
     a: Yes. A good reward-based puppy class gives your puppy safe play with other puppies, where they learn that hard bites end the fun, and gives you coaching on timing. Choose a class that uses positive methods and groups puppies by age and size.
+  - q: Why does my herding-breed puppy nip at heels?
+    a: Breeds developed to move livestock, such as Border Collies, Australian Shepherds, Corgis and cattle dogs, often feel a strong pull to chase and nip moving feet. The same freeze-and-redirect plan works, but these puppies also need an outlet for the instinct, such as a flirt pole, tug or herding-style games like treibball. Preventive Vet notes some may need management for life rather than simply outgrowing it.
   - q: How do I stop my puppy from biting my children?
     a: Always supervise, and give children a simple job. They freeze, fold their arms and look away if the puppy mouths, then let an adult redirect the puppy to a toy. Avoid games where kids run and the puppy chases, and use a gate or pen so the puppy has calm time away when play gets too exciting.
 sources:
@@ -35,6 +38,15 @@ sources:
   - title: Inappropriate Mouthing
     publisher: ASPCA
     url: https://www.aspca.org/pet-care/general-pet-care/inappropriate-mouthing-dogs
+  - title: Mouthing, Nipping and Biting in Puppies
+    publisher: ASPCA
+    url: https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/mouthing-nipping-and-biting-puppies
+  - title: Puppy Nipping and Biting
+    publisher: Preventive Vet (Cathy Madson, MA, CBCC-KA, CPDT-KA)
+    url: https://www.preventivevet.com/dogs/puppy-nipping-and-biting
+  - title: Why Dogs Nip Their Owners' Ankles
+    publisher: Rover (originally by Christy Caplan, CVT; quotes Allie Bender, CPDT)
+    url: https://www.rover.com/blog/dogs-nip-owners-ankles
 ---
 If your hands, sleeves and ankles are covered in tiny scratches, you are in good company. Puppy teeth are needle-sharp, and almost every puppy goes through a stage where it feels like they bite everything that moves, especially you.
 
@@ -85,8 +97,24 @@ Here is a quick decision guide for the situations owners ask about most.
 | Hard bite during a game | Over-aroused | Freeze, end the game briefly, restart calmer with a toy |
 | Wild, frantic biting, often in the evening | Overtired | Potty break, then a nap in the crate or pen with a chew |
 | Biting when picked up or brushed | Dislikes handling | Shorter handling, lots of treats, build up slowly |
-| Nipping at feet and clothes as you walk | Chase play | Stop moving, redirect to a toy dragged on the floor |
+| Nipping at feet and clothes as you walk | Chase play | Stop moving, redirect to a toy dragged on the floor (more below) |
 | Chewing furniture, shoes or cords | Teething or boredom | Manage access, swap for an appropriate chew |
+
+## How do you stop a puppy nipping at your feet, clothes or hands?
+
+Nipping is the quick grab-and-let-go version of puppy biting, and it tends to happen in the same few situations every day. Each one has its own trigger, so each needs a slightly different fix on top of the 7 steps above.
+
+**Feet and ankles as you walk.** Moving feet invite a chase, especially in herding breeds such as Border Collies, Australian Shepherds, Corgis and cattle dogs, where the trainer quoted by Rover links the nip to the instinct to move livestock. The ASPCA's fix: keep a tug toy in your pocket, and when your puppy ambushes your feet, stop walking, wave the toy, and start moving again only once they grab it. With no toy handy, freeze and wait, then praise and bring out a toy the moment they let go. Herding-type puppies also do better with a regular outlet for the urge, such as a flirt pole or tug session before your busiest walking times.
+
+**Pant legs, sleeves and robes.** Loose fabric that flaps is irresistible. Preventive Vet's behavior expert suggests skipping wide-leg trousers, pajama bottoms and loose sleeves around a nippy puppy for now, and moving more slowly. The ASPCA adds that a taste deterrent can go on clothing as well as furniture, used for at least two weeks alongside toys, never instead of them.
+
+**Hands during petting.** Many puppies mouth when stroked or scratched, unless they're sleepy. Keep pets short and slow, hold a toy or chew in your other hand as a "shield," and if your puppy gets wound up, the ASPCA suggests feeding small treats from your other hand so their mouth has something better to do.
+
+**Greetings and guests.** Excited arrivals bring jumping and nipping together. Preventive Vet's approach is to toss a few treats on the floor behind your puppy as people come in, then ask for a sit once all four feet are down. A leash or a gate during the first few minutes keeps it from turning into a game.
+
+**When your puppy keeps coming back.** If nipping continues after you freeze and redirect, end the interaction. The ASPCA describes walking away and ignoring your puppy for 30 to 60 seconds, or leaving the room for the same time if they follow and keep nipping. Then come back calm and start again with a toy.
+
+A puppy who doesn't usually nip but suddenly starts may be scared or sore, so the "when to get help" signs below apply here too.
 
 ## Should you say "ouch" when your puppy bites?
 

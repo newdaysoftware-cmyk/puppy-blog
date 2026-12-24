@@ -97,7 +97,7 @@ None of the lists we compared include these, or they advise against them:
 - **Retractable leashes.** Purina prefers a traditional leash, and the ASPCA specifies a non-retractable one.
 - **Toys with small or loose parts.** Purina warns against small parts, soft toys that break apart, yarn and anything stringy, and PetMD says to throw out toys with loose strings, stuffing, squeakers or broken parts.
 - **Old shoes and clothes as toys.** Purina notes they teach a puppy that shoes and clothing are fair game.
-- **Puppy pads, unless you need them.** PetMD frames them as most useful in places like high-rise apartments; if you can get outside quickly, they are optional.
+- **Puppy pads, unless you need them.** PetMD frames them as most useful in places like high-rise apartments; if you can get outside quickly, they are optional. If you do use them, set them up as in our guide to [potty training a puppy on pads](/potty-training/how-to-potty-train-a-puppy-on-pads/) so they don't slow down outdoor training.
 - **An expensive first bed.** A chewed or soiled bed is a common early loss, and your puppy will need a bigger one anyway.
 - **Flea, tick and worming products bought on your own.** PetMD says to talk to your vet first, because suitability depends on your puppy's age and weight.
 
