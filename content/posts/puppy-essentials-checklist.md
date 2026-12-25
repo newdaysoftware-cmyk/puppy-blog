@@ -53,7 +53,7 @@ These are the items that show up on most of the lists we reviewed. With these in
 |---|---|---|
 | Food | The same food the breeder or shelter is feeding; if you plan to switch, a "complete and balanced" puppy food with an AAFCO statement for growth on the label | Dogs Trust advises asking what the puppy currently eats and, if you change food, switching gradually |
 | Food and water bowls | Shallow, sturdy, tip-resistant, easy to clean, with a nonslip base | Fresh water should be available all day |
-| Crate, pen or gate | A crate sized for the adult dog with a divider, or a pen; a pressure- or hardware-mounted gate for stairs and off-limits rooms, and a must if you're [introducing your puppy to a cat](/behavior/how-to-introduce-a-puppy-to-a-cat/) | Gives your puppy a safe place to nap and you a way to supervise |
+| Crate, pen or gate | A crate sized for the adult dog with a divider, or a pen ([which to choose](/crate-training/playpen-vs-crate-for-puppy/)); a pressure- or hardware-mounted gate for stairs and off-limits rooms, and a must if you're [introducing your puppy to a cat](/behavior/how-to-introduce-a-puppy-to-a-cat/) | Gives your puppy a safe place to nap and you a way to supervise |
 | Bed | Washable and chew-resistant, big enough to lie flat out | Accidents and chewing happen in week one |
 | Flat collar and ID tag | Adjustable buckle collar; tag with at least your name and phone number | Required in many places, and your puppy's best way home if lost |
 | Leash | A 6-foot fixed leash in nylon or leather ([how to pick the width and clip](/basic-commands/best-leash-for-puppy-training/)) | Needed for potty trips in the yard and, later, walks |

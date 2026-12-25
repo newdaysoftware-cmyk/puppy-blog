@@ -71,6 +71,8 @@ New domains get little traffic for the first 3 to 6 months. The fastest route is
 
 - 2026-12-24 (note, not a full review): Nipping (priority 1) merged into the biting guide as a new section rather than a separate post: its SERP is the same puppy-biting pages, so two pages would compete. Rule of thumb going forward: before writing a close variant of an existing post, check whether the top results overlap; if they do, expand the existing post. Pads guide published (potty hub now 4). Buying guide due by the 12-27 run at the latest (12-16 leaves the last-10 window after the 12-26 post): candidates are playpen vs crate, large-breed puppy food and the new 'best puppy pads' (pairs with today's guide); none has volume data yet.
 
+- 2026-12-25 (note, not a full review): SE Ranking credits still out (1 failed batch call), expected back around 2027-01-06. Playpen-vs-crate buying guide published (crate hub now 4; mix now 4/10). Biting-chewing and schedules are the smallest hubs at 3; the next runs should favor their priority-2 items (chewing furniture, biting leash), and when credits return, check all null priority-2 items in one batch first. Owner action still open: verify Google Search Console for free ranking data.
+
 ## Content mix decision (2026-11-28)
 
 Owner decision: about 70% how-to and 30% buying-decision guides (`type: buying-guide`). Reason: informational queries lose many clicks to AI answers, while purchase-decision queries keep more clicks and earn far more per visitor once affiliates are added. Buying guides never claim testing or ownership. See AGENT.md "Content mix".

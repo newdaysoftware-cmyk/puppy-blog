@@ -100,7 +100,7 @@ Expect this to take days or weeks, not an afternoon. Blue Cross says progress ca
 
 Only for part of the day. The AKC says that once a puppy is comfortable at home, an hour or more in the crate is fine, but someone should still let them out once or twice a day after you go back to work. Adopt a Pet adds that a puppy shouldn't be crated longer than they can hold their bladder, or while hungry.
 
-For longer stretches, Adopt a Pet notes that an exercise pen may work better than a closed crate: a bed at one end and a potty pad or turf tray at the other. Keep the crate for naps and overnight sleep, where it shines. If your puppy already cries in the crate, start with our guide to [a puppy crying in the crate at night](/crate-training/puppy-crying-in-crate-at-night/) before adding daytime absences.
+For longer stretches, Adopt a Pet notes that an [exercise pen may work better than a closed crate](/crate-training/playpen-vs-crate-for-puppy/): a bed at one end and a potty pad or turf tray at the other. Keep the crate for naps and overnight sleep, where it shines. If your puppy already cries in the crate, start with our guide to [a puppy crying in the crate at night](/crate-training/puppy-crying-in-crate-at-night/) before adding daytime absences.
 
 ## A workday plan for each age
 
