@@ -73,6 +73,8 @@ New domains get little traffic for the first 3 to 6 months. The fastest route is
 
 - 2026-12-25 (note, not a full review): SE Ranking credits still out (1 failed batch call), expected back around 2027-01-06. Playpen-vs-crate buying guide published (crate hub now 4; mix now 4/10). Biting-chewing and schedules are the smallest hubs at 3; the next runs should favor their priority-2 items (chewing furniture, biting leash), and when credits return, check all null priority-2 items in one batch first. Owner action still open: verify Google Search Console for free ranking data.
 
+- 2026-12-26 (note, not a full review): SE Ranking credits still out (1 failed batch call), expected back around 2027-01-06. Furniture-chewing guide published (biting-chewing hub now 4; schedules is the smallest hub at 3). Mix is 4/10 now and drops to 3/10 when 12-19 leaves the window, so a buying guide is due by the 12-30 run (best puppy pads, baby gate, shampoo or large-breed food). Monday 12-28 is a full review.
+
 ## Content mix decision (2026-11-28)
 
 Owner decision: about 70% how-to and 30% buying-decision guides (`type: buying-guide`). Reason: informational queries lose many clicks to AI answers, while purchase-decision queries keep more clicks and earn far more per visitor once affiliates are added. Buying guides never claim testing or ownership. See AGENT.md "Content mix".

@@ -98,7 +98,7 @@ Here is a quick decision guide for the situations owners ask about most.
 | Wild, frantic biting, often in the evening | Overtired | Potty break, then a nap in the crate or pen with a chew |
 | Biting when picked up or brushed | Dislikes handling | Shorter handling, lots of treats, build up slowly |
 | Nipping at feet and clothes as you walk | Chase play | Stop moving, redirect to a toy dragged on the floor (more below) |
-| Chewing furniture, shoes or cords | Teething or boredom | Manage access, swap for an appropriate chew |
+| Chewing furniture, shoes or cords | Teething or boredom | Manage access, swap for an appropriate chew ([full furniture-chewing plan](/biting-chewing/how-to-stop-puppy-chewing-furniture/)) |
 
 ## How do you stop a puppy nipping at your feet, clothes or hands?
 

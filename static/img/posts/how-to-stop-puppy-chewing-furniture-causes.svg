@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 618" width="900" height="618" role="img" aria-label="Chart matching when a puppy chews furniture to the likely cause and the first fix">
+<rect width="900" height="618" fill="#fff"/>
+<text x="30" y="46" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="bold" fill="#1E2B38">Why is your puppy chewing the furniture?</text>
+<text x="30" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#55626F">Match what you see to the likely cause, then start with that fix.</text>
+<text x="40" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#17706A">WHAT YOU SEE</text>
+<text x="360" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#17706A">LIKELY CAUSE</text>
+<text x="630" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#17706A">FIRST FIX</text>
+<rect x="30" y="120" width="300" height="96" rx="12" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<text x="46" y="150" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">Gnaws anything firm:</text>
+<text x="46" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">table legs, baseboards</text>
+<text x="46" y="198" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38" font-style="italic">Age about 12 wk–6 mo</text>
+<path d="M332 168 l14 0" stroke="#1E2B38" stroke-width="3"/><path d="M350 168 l-8 -6 l0 12 z" fill="#1E2B38"/>
+<rect x="352" y="120" width="236" height="96" rx="12" fill="#17706A"/>
+<text x="470" y="175" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#fff" text-anchor="middle">Teething</text>
+<path d="M590 168 l14 0" stroke="#1E2B38" stroke-width="3"/><path d="M608 168 l-8 -6 l0 12 z" fill="#1E2B38"/>
+<rect x="610" y="120" width="260" height="96" rx="12" fill="#DDEB55" stroke="#17706A" stroke-width="2"/>
+<text x="626" y="150" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">Frozen rubber chew</text>
+<text x="626" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">or wet washcloth,</text>
+<text x="626" y="198" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">more daily chew time</text>
+<rect x="30" y="232" width="300" height="96" rx="12" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<text x="46" y="262" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">Chews when you're home</text>
+<text x="46" y="286" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">but busy, or after a</text>
+<text x="46" y="310" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">quiet, low-activity day</text>
+<path d="M332 280 l14 0" stroke="#1E2B38" stroke-width="3"/><path d="M350 280 l-8 -6 l0 12 z" fill="#1E2B38"/>
+<rect x="352" y="232" width="236" height="96" rx="12" fill="#17706A"/>
+<text x="470" y="287" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#fff" text-anchor="middle">Boredom</text>
+<path d="M590 280 l14 0" stroke="#1E2B38" stroke-width="3"/><path d="M608 280 l-8 -6 l0 12 z" fill="#1E2B38"/>
+<rect x="610" y="232" width="260" height="96" rx="12" fill="#DDEB55" stroke="#17706A" stroke-width="2"/>
+<text x="626" y="262" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">Walk, play, training,</text>
+<text x="626" y="286" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">part of meals in a</text>
+<text x="626" y="310" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">puzzle toy; rotate toys</text>
+<rect x="30" y="344" width="300" height="96" rx="12" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<text x="46" y="374" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">Goes for things that</text>
+<text x="46" y="398" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">smell like you: shoes,</text>
+<text x="46" y="422" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">remotes, cushions</text>
+<path d="M332 392 l14 0" stroke="#1E2B38" stroke-width="3"/><path d="M350 392 l-8 -6 l0 12 z" fill="#1E2B38"/>
+<rect x="352" y="344" width="236" height="96" rx="12" fill="#17706A"/>
+<text x="470" y="388" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#fff" text-anchor="middle">Scent and</text>
+<text x="470" y="412" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#fff" text-anchor="middle">exploring</text>
+<path d="M590 392 l14 0" stroke="#1E2B38" stroke-width="3"/><path d="M608 392 l-8 -6 l0 12 z" fill="#1E2B38"/>
+<rect x="610" y="344" width="260" height="96" rx="12" fill="#DDEB55" stroke="#17706A" stroke-width="2"/>
+<text x="626" y="374" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">Put them away;</text>
+<text x="626" y="398" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">block rooms you</text>
+<text x="626" y="422" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">can't supervise</text>
+<rect x="30" y="456" width="300" height="96" rx="12" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<text x="46" y="486" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">Only when left alone,</text>
+<text x="46" y="510" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">at doors or windows,</text>
+<text x="46" y="534" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">with whining or pacing</text>
+<path d="M332 504 l14 0" stroke="#1E2B38" stroke-width="3"/><path d="M350 504 l-8 -6 l0 12 z" fill="#1E2B38"/>
+<rect x="352" y="456" width="236" height="96" rx="12" fill="#B8452E"/>
+<text x="470" y="500" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#fff" text-anchor="middle">Possible</text>
+<text x="470" y="524" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#fff" text-anchor="middle">separation stress</text>
+<path d="M590 504 l14 0" stroke="#1E2B38" stroke-width="3"/><path d="M608 504 l-8 -6 l0 12 z" fill="#1E2B38"/>
+<rect x="610" y="456" width="260" height="96" rx="12" fill="#F6DDD6" stroke="#17706A" stroke-width="2"/>
+<text x="626" y="486" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">Talk to your vet or a</text>
+<text x="626" y="510" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">behavior professional;</text>
+<text x="626" y="534" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">don't just crate longer</text>
+<text x="30" y="598" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F">Based on ASPCA, AKC, PetMD (veterinary behaviorist) and PDSA guidance. Every cause also needs legal chews.</text>
+</svg>

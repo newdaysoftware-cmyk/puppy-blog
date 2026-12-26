@@ -70,7 +70,7 @@ Hold off on vigorous tug games. PetMD warns that tugging too hard with puppies u
 
 ### 12 to 24 weeks: peak teething
 
-This is when baby teeth fall out, gums feel sore and your furniture is most at risk. Cold helps: the AKC notes that cold chews can ease tender gums, and PetMD recommends soft puppy rubber toys you can stuff and freeze. A wet washcloth twisted and frozen is a cheap option to offer while you're watching.
+This is when baby teeth fall out, gums feel sore and your furniture is most at risk (here is [how to stop a puppy chewing furniture](/biting-chewing/how-to-stop-puppy-chewing-furniture/) if it already is). Cold helps: the AKC notes that cold chews can ease tender gums, and PetMD recommends soft puppy rubber toys you can stuff and freeze. A wet washcloth twisted and frozen is a cheap option to offer while you're watching.
 
 Good picks at this stage:
 
