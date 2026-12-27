@@ -169,4 +169,4 @@ Good goals for this month:
 - **Not finishing meals after a drop to three**: check the daily amount, not just the number of meals, and ask your vet if appetite falls off.
 - **Anything that looks like illness**, such as vomiting, diarrhea, lethargy or a sudden change in toilet habits: call your vet before changing the routine.
 
-The next big shift comes around four to six months, when naps get fewer, adult teeth finish and meals drop again. Until then, keep the rhythm steady, stretch one gap at a time and let accidents tell you when you've gone too far.
+The next big shift comes around four to six months, when naps get fewer, adult teeth finish and meals drop again (see our [puppy schedule by age](/puppy-schedules/puppy-schedule-by-age/) for what follows). Until then, keep the rhythm steady, stretch one gap at a time and let accidents tell you when you've gone too far.

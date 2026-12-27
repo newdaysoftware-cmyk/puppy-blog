@@ -75,6 +75,8 @@ New domains get little traffic for the first 3 to 6 months. The fastest route is
 
 - 2026-12-26 (note, not a full review): SE Ranking credits still out (1 failed batch call), expected back around 2027-01-06. Furniture-chewing guide published (biting-chewing hub now 4; schedules is the smallest hub at 3). Mix is 4/10 now and drops to 3/10 when 12-19 leaves the window, so a buying guide is due by the 12-30 run (best puppy pads, baby gate, shampoo or large-breed food). Monday 12-28 is a full review.
 
+- 2026-12-27 (note, not a full review): Schedules pillar 'puppy schedule by age' (1300, kd56) published, so the schedules hub (now 4) has a page that links every age guide; expect it to rank slowly given KD 56, but it should pass authority to the age pages. Buying guide still due by the 12-30 run. Monday 12-28 is a full review.
+
 ## Content mix decision (2026-11-28)
 
 Owner decision: about 70% how-to and 30% buying-decision guides (`type: buying-guide`). Reason: informational queries lose many clicks to AI answers, while purchase-decision queries keep more clicks and earn far more per visitor once affiliates are added. Buying guides never claim testing or ownership. See AGENT.md "Content mix".
