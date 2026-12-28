@@ -77,6 +77,8 @@ New domains get little traffic for the first 3 to 6 months. The fastest route is
 
 - 2026-12-27 (note, not a full review): Schedules pillar 'puppy schedule by age' (1300, kd56) published, so the schedules hub (now 4) has a page that links every age guide; expect it to rank slowly given KD 56, but it should pass authority to the age pages. Buying guide still due by the 12-30 run. Monday 12-28 is a full review.
 
+- 2026-12-28 (weekly review): SE Ranking credits still used up (domain check failed, 1 call), so no ranking data for the 4th straight review; site is 30 days old with 34 posts, all with diagrams. No refresh needed (no data; posts 1-30 days old). Puppy-pads buying guide published (potty hub now 5, mix 4/10, next guide due once 12-23 leaves the window, around 1-02). Every hub except basic-commands/behavior is at 4-5 posts, so priority-2 tie-breaks now favor schedules, crate and biting-chewing (4 each). When credits return (~2027-01-06), first batch-check all null priority-1/2 items. Owner actions unchanged: verify Google Search Console (free ranking data) and check the SE Ranking allowance.
+
 ## Content mix decision (2026-11-28)
 
 Owner decision: about 70% how-to and 30% buying-decision guides (`type: buying-guide`). Reason: informational queries lose many clicks to AI answers, while purchase-decision queries keep more clicks and earn far more per visitor once affiliates are added. Buying guides never claim testing or ownership. See AGENT.md "Content mix".

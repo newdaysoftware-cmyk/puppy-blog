@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-label="Common puppy pad sizes drawn to the same scale, from 21 by 21 inches to 27.5 by 44 inches">
+<rect width="900" height="500" fill="#fff"/>
+<text x="30" y="44" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="bold" fill="#1E2B38">Common puppy pad sizes, drawn to the same scale</text>
+<text x="30" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#55626F">Sizes from Chewy, PetSmart and Rover listings (December 2026). Width x length in inches.</text>
+<rect x="30" y="243" width="130" height="130" rx="6" fill="#EEF4F1" stroke="#17706A" stroke-width="3"/>
+<text x="95" y="403" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E2B38" text-anchor="middle">21 x 21 in</text>
+<text x="95" y="425" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">Regular</text>
+<text x="95" y="443" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">(Hartz)</text>
+<rect x="182" y="230" width="136" height="143" rx="6" fill="#EEF4F1" stroke="#17706A" stroke-width="3"/>
+<text x="250" y="403" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E2B38" text-anchor="middle">22 x 23 in</text>
+<text x="250" y="425" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">Common standard</text>
+<rect x="341" y="224" width="143" height="149" rx="6" fill="#EEF4F1" stroke="#17706A" stroke-width="3"/>
+<text x="412" y="403" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E2B38" text-anchor="middle">23 x 24 in</text>
+<text x="412" y="425" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">Common standard</text>
+<rect x="505" y="162" width="174" height="211" rx="6" fill="#EEF4F1" stroke="#17706A" stroke-width="3"/>
+<text x="592" y="403" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E2B38" text-anchor="middle">28 x 34 in</text>
+<text x="592" y="425" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">X-Large</text>
+<text x="592" y="443" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">(Frisco, Wee-Wee)</text>
+<rect x="701" y="100" width="170" height="273" rx="6" fill="#EEF4F1" stroke="#17706A" stroke-width="3"/>
+<text x="786" y="403" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E2B38" text-anchor="middle">27.5 x 44 in</text>
+<text x="786" y="425" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">Gigantic</text>
+<text x="786" y="443" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F" text-anchor="middle">(Wee-Wee)</text>
+<rect x="518" y="178" width="149" height="180" rx="4" fill="none" stroke="#17706A" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="592" y="259" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#17706A" text-anchor="middle">absorbent core</text>
+<text x="592" y="279" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#17706A" text-anchor="middle">about 24 x 29</text>
+<text x="30" y="473" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1E2B38">Compare the absorbent core, not just the outer size: on this XL pad the core is about 24 x 29 in.</text>
+</svg>

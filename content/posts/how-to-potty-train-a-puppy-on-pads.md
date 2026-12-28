@@ -68,7 +68,7 @@ Where the pad sits matters as much as the pad itself. Puppies prefer not to soil
 - **Remove look-alikes.** Small throw rugs and bath mats feel like pads to a puppy, so roll them up for now (Chewy's guide recommends this too).
 - **Keep treats nearby.** A jar of small treats next to the pad (out of reach) means you can reward within a second or two.
 
-**Which pad type?** Disposable pads are the easiest to clean up and the trainer in Chewy's guide favors them for travel too. Washable pads cut waste but need frequent laundering. Grass or turf trays cost more; Chewy's guide notes they suit dogs who are used to going on grass.
+**Which pad type?** Disposable pads are the easiest to clean up and the trainer in Chewy's guide favors them for travel too. Washable pads cut waste but need frequent laundering. Grass or turf trays cost more; Chewy's guide notes they suit dogs who are used to going on grass. Our [puppy pad buying guide](/potty-training/best-puppy-pads/) compares sizes, features and running costs.
 
 ## How to potty train a puppy on pads, step by step
 
