@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" role="img" aria-label="Walk timeline showing four moments when puppies grab the leash, the usual reason at each moment and the first fix to try">
+<rect width="900" height="640" fill="#fff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="30" y="46" font-size="24" font-weight="bold" fill="#1E2B38">When does your puppy grab the leash?</text>
+<text x="30" y="74" font-size="15" fill="#55626F">The moment it happens usually tells you why, and which fix to start with.</text>
+<!-- timeline -->
+<path d="M60 128 L846 128" stroke="#17706A" stroke-width="4"/>
+<path d="M860 128 l-16 -9 l0 18 z" fill="#17706A"/>
+<circle cx="130" cy="128" r="12" fill="#17706A"/>
+<circle cx="340" cy="128" r="12" fill="#17706A"/>
+<circle cx="550" cy="128" r="12" fill="#17706A"/>
+<circle cx="760" cy="128" r="12" fill="#17706A"/>
+<text x="130" y="108" font-size="14" fill="#55626F" text-anchor="middle">START</text>
+<text x="760" y="108" font-size="14" fill="#55626F" text-anchor="middle">END</text>
+<!-- column headers -->
+<rect x="30" y="152" width="200" height="72" rx="12" fill="#17706A"/>
+<text x="130" y="183" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">Leash goes on,</text>
+<text x="130" y="207" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">first minutes</text>
+<rect x="240" y="152" width="200" height="72" rx="12" fill="#17706A"/>
+<text x="340" y="183" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">Held back from</text>
+<text x="340" y="207" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">something</text>
+<rect x="450" y="152" width="200" height="72" rx="12" fill="#17706A"/>
+<text x="550" y="183" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">You stop, or the</text>
+<text x="550" y="207" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">walk gets dull</text>
+<rect x="660" y="152" width="200" height="72" rx="12" fill="#17706A"/>
+<text x="760" y="183" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">Turning for</text>
+<text x="760" y="207" font-size="17" font-weight="bold" fill="#fff" text-anchor="middle">home</text>
+<!-- why row -->
+<text x="30" y="254" font-size="15" font-weight="bold" fill="#17706A">USUAL REASON</text>
+<rect x="30" y="266" width="200" height="130" rx="12" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<text x="44" y="296" font-size="15" fill="#1E2B38">Excitement, or</text>
+<text x="44" y="320" font-size="15" fill="#1E2B38">nerves about the</text>
+<text x="44" y="344" font-size="15" fill="#1E2B38">leash; wound up</text>
+<text x="44" y="368" font-size="15" fill="#1E2B38">after time indoors</text>
+<rect x="240" y="266" width="200" height="130" rx="12" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<text x="254" y="296" font-size="15" fill="#1E2B38">Frustration: a dog,</text>
+<text x="254" y="320" font-size="15" fill="#1E2B38">person or smell</text>
+<text x="254" y="344" font-size="15" fill="#1E2B38">they can't reach,</text>
+<text x="254" y="368" font-size="15" fill="#1E2B38">or a tight leash</text>
+<rect x="450" y="266" width="200" height="130" rx="12" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<text x="464" y="296" font-size="15" fill="#1E2B38">Boredom or a bid</text>
+<text x="464" y="320" font-size="15" fill="#1E2B38">for play; the</text>
+<text x="464" y="344" font-size="15" fill="#1E2B38">wiggling strap</text>
+<text x="464" y="368" font-size="15" fill="#1E2B38">looks like a toy</text>
+<rect x="660" y="266" width="200" height="130" rx="12" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<text x="674" y="296" font-size="15" fill="#1E2B38">Doesn't want the</text>
+<text x="674" y="320" font-size="15" fill="#1E2B38">fun to end, or</text>
+<text x="674" y="344" font-size="15" fill="#1E2B38">overtired and</text>
+<text x="674" y="368" font-size="15" fill="#1E2B38">past their limit</text>
+<!-- fix row -->
+<text x="30" y="428" font-size="15" font-weight="bold" fill="#17706A">FIRST FIX</text>
+<rect x="30" y="440" width="200" height="130" rx="12" fill="#DDEB55" stroke="#17706A" stroke-width="2"/>
+<text x="44" y="470" font-size="15" fill="#1E2B38">Calm leash-on</text>
+<text x="44" y="494" font-size="15" fill="#1E2B38">routine: sit, clip,</text>
+<text x="44" y="518" font-size="15" fill="#1E2B38">treat; a short</text>
+<text x="44" y="542" font-size="15" fill="#1E2B38">sniff-and-play first</text>
+<rect x="240" y="440" width="200" height="130" rx="12" fill="#DDEB55" stroke="#17706A" stroke-width="2"/>
+<text x="254" y="470" font-size="15" fill="#1E2B38">Add distance, keep</text>
+<text x="254" y="494" font-size="15" fill="#1E2B38">the leash slack,</text>
+<text x="254" y="518" font-size="15" fill="#1E2B38">reward each look</text>
+<text x="254" y="542" font-size="15" fill="#1E2B38">back at you</text>
+<rect x="450" y="440" width="200" height="130" rx="12" fill="#DDEB55" stroke="#17706A" stroke-width="2"/>
+<text x="464" y="470" font-size="15" fill="#1E2B38">Toy to carry, treat</text>
+<text x="464" y="494" font-size="15" fill="#1E2B38">games and sniff</text>
+<text x="464" y="518" font-size="15" fill="#1E2B38">breaks before they</text>
+<text x="464" y="542" font-size="15" fill="#1E2B38">go for the leash</text>
+<rect x="660" y="440" width="200" height="130" rx="12" fill="#DDEB55" stroke="#17706A" stroke-width="2"/>
+<text x="674" y="470" font-size="15" fill="#1E2B38">Shorter walks; a</text>
+<text x="674" y="494" font-size="15" fill="#1E2B38">stuffed toy or game</text>
+<text x="674" y="518" font-size="15" fill="#1E2B38">waiting at home,</text>
+<text x="674" y="542" font-size="15" fill="#1E2B38">then a nap</text>
+<text x="30" y="606" font-size="14" fill="#55626F">Based on AKC (CPDT-KA trainer), Maryland SPCA, Bideawee, Purina and vet-reviewed Dogster guidance.</text>
+<text x="30" y="626" font-size="14" fill="#55626F">At every moment: don't tug back, and back-clip the leash so it's out of the way.</text>
+</g>
+</svg>

@@ -99,6 +99,7 @@ Here is a quick decision guide for the situations owners ask about most.
 | Biting when picked up or brushed | Dislikes handling | Shorter handling, lots of treats, build up slowly |
 | Nipping at feet and clothes as you walk | Chase play | Stop moving, redirect to a toy dragged on the floor (more below) |
 | Chewing furniture, shoes or cords | Teething or boredom | Manage access, swap for an appropriate chew ([full furniture-chewing plan](/biting-chewing/how-to-stop-puppy-chewing-furniture/)) |
+| Grabbing the leash on walks | Play, excitement or frustration | Freeze, don't tug back, reward the let-go ([leash-biting plan](/biting-chewing/how-to-stop-puppy-biting-leash/)) |
 
 ## How do you stop a puppy nipping at your feet, clothes or hands?
 

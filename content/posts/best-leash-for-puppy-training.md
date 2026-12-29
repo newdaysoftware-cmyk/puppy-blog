@@ -204,7 +204,7 @@ Expect some of this, since a wiggling strap looks like a tug toy. Purina adds th
 3. **Reward letting go.** When your puppy drops the leash, or looks at it without grabbing, wait 2 to 3 seconds and give a really good treat.
 4. **Don't tug back.** Pulling turns it into a game.
 
-Maryland SPCA lists a chain leash as another option, since metal is unpleasant to bite. But Preventive Vet notes that some dogs chew chain anyway, and chewing on it can damage teeth. Training comes first.
+Maryland SPCA lists a chain leash as another option, since metal is unpleasant to bite. But Preventive Vet notes that some dogs chew chain anyway, and chewing on it can damage teeth. Training comes first, and our step-by-step guide on [how to stop a puppy biting the leash](/biting-chewing/how-to-stop-puppy-biting-leash/) covers the two-leash swap and what to do at each point of the walk.
 
 ## Getting your puppy used to the leash
 
