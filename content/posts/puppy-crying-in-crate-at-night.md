@@ -77,7 +77,7 @@ A puppy who napped until 9 p.m. may not be ready for bed at 10. One who missed t
 
 8. **Consider a set alarm in the first week.** Taking your puppy out before they wake and cry keeps the bladder from forcing the issue and helps nights stay quiet.
 
-9. **Practice crate time during the day.** This is what actually solves crate crying long term. Feed meals in the crate, toss treats in, and close the door for short periods while you are in the room, building up slowly. A puppy who naps happily in the crate at 2 p.m. is far more likely to sleep in it at 2 a.m.
+9. **Practice crate time during the day.** This is what actually solves crate crying long term (our [step-by-step guide to crate training a puppy](/crate-training/how-to-crate-train-a-puppy/) breaks it into stages). Feed meals in the crate, toss treats in, and close the door for short periods while you are in the room, building up slowly. A puppy who naps happily in the crate at 2 p.m. is far more likely to sleep in it at 2 a.m.
 
 ## Potty cry or protest? How to tell
 

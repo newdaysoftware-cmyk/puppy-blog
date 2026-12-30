@@ -81,6 +81,8 @@ New domains get little traffic for the first 3 to 6 months. The fastest route is
 
 - 2026-12-29 (note, not a full review): SE Ranking credits still used up (1 failed batch call), expected back around 2027-01-06. Leash-biting guide published (biting-chewing hub now 5); schedules and crate are the 4-post hubs, so priority-2 tie-breaks favor them next, though their remaining items overlap existing pages: consider their buying-guide or merge options. Next buying guide due around 1-02 (baby gate, shampoo or large-breed food).
 
+- 2026-12-30 (note, not a full review): Crate pillar 'how to crate train a puppy' (33100, kd71) published (crate hub now 5); like the schedules pillar it will rank slowly, but it gives the crate spokes a hub page. Both remaining priority-2 crate items were merged or skipped as overlaps. Schedules is now the only 4-post hub, and its priority-2 item (10-week schedule) overlaps; consider promoting the 16-week/4-month schedule once credits return (~1-06) and demand is checked. Next buying guide due once 12-23 leaves the window (around 1-02): baby gate, shampoo or large-breed food.
+
 ## Content mix decision (2026-11-28)
 
 Owner decision: about 70% how-to and 30% buying-decision guides (`type: buying-guide`). Reason: informational queries lose many clicks to AI answers, while purchase-decision queries keep more clicks and earn far more per visitor once affiliates are added. Buying guides never claim testing or ownership. See AGENT.md "Content mix".
