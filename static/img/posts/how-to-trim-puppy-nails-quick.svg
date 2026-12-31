@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" role="img" aria-label="Side views of a light puppy nail and a dark puppy nail showing where the quick sits and where to cut, plus how the cut surface looks when to keep trimming and when to stop">
+<rect width="900" height="580" fill="#fff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="30" y="44" font-size="24" font-weight="bold" fill="#1E2B38">Where to cut a puppy's nail</text>
+<text x="30" y="70" font-size="15" fill="#55626F">The quick is the living part inside the nail. Cut only the tip, past the curve.</text>
+
+<!-- Light nail panel -->
+<rect x="30" y="90" width="410" height="290" rx="12" fill="#F7FAF8" stroke="#D5E1DB"/>
+<text x="50" y="120" font-size="17" font-weight="bold" fill="#17706A">Light (clear) nail: quick is visible</text>
+<rect x="50" y="150" width="110" height="110" rx="40" fill="#EEF4F1" stroke="#9AA7A2"/>
+<text x="92" y="210" font-size="14" fill="#55626F" text-anchor="middle">toe</text>
+<path d="M150,165 Q300,160 360,270 L350,276 Q280,215 150,245 Z" fill="#F4EFE6" stroke="#8A7E6A" stroke-width="2"/>
+<path d="M150,180 Q230,180 262,214 Q235,226 150,232 Z" fill="#E88A8A"/>
+<line x1="279" y1="174" x2="303" y2="244" stroke="#17706A" stroke-width="3" stroke-dasharray="7 5"/>
+<line x1="215" y1="206" x2="150" y2="300" stroke="#9AA7A2" stroke-width="1.5"/>
+<line x1="303" y1="244" x2="320" y2="300" stroke="#9AA7A2" stroke-width="1.5"/>
+<text x="50" y="320" font-size="15" font-weight="bold" fill="#1E2B38">Quick (pink)</text>
+<text x="50" y="342" font-size="14" fill="#55626F">blood vessel and nerve</text>
+<text x="250" y="320" font-size="15" font-weight="bold" fill="#17706A">Cut line</text>
+<text x="250" y="342" font-size="14" fill="#55626F">2 to 3 mm short of</text>
+<text x="250" y="362" font-size="14" fill="#55626F">the quick (VCA)</text>
+
+<!-- Dark nail panel -->
+<rect x="460" y="90" width="410" height="290" rx="12" fill="#F7FAF8" stroke="#D5E1DB"/>
+<text x="480" y="120" font-size="17" font-weight="bold" fill="#17706A">Dark nail: quick is hidden</text>
+<rect x="480" y="150" width="110" height="110" rx="40" fill="#EEF4F1" stroke="#9AA7A2"/>
+<text x="522" y="210" font-size="14" fill="#55626F" text-anchor="middle">toe</text>
+<path d="M580,165 Q730,160 790,270 L780,276 Q710,215 580,245 Z" fill="#3A3A3A" stroke="#1E2B38" stroke-width="2"/>
+<path d="M580,180 Q660,180 692,214 Q665,226 580,232 Z" fill="none" stroke="#E88A8A" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="752" y1="196" x2="770" y2="250" stroke="#DDEB55" stroke-width="3"/>
+<line x1="766" y1="216" x2="779" y2="256" stroke="#DDEB55" stroke-width="3"/>
+<line x1="738" y1="182" x2="760" y2="246" stroke="#DDEB55" stroke-width="3"/>
+<line x1="640" y1="210" x2="580" y2="300" stroke="#9AA7A2" stroke-width="1.5"/>
+<line x1="760" y1="250" x2="760" y2="300" stroke="#9AA7A2" stroke-width="1.5"/>
+<text x="480" y="320" font-size="15" font-weight="bold" fill="#1E2B38">Quick (can't see)</text>
+<text x="480" y="342" font-size="14" fill="#55626F">assume it is close</text>
+<text x="680" y="320" font-size="15" font-weight="bold" fill="#17706A">Thin slices</text>
+<text x="680" y="342" font-size="14" fill="#55626F">1 to 2 mm at a time,</text>
+<text x="680" y="362" font-size="14" fill="#55626F">check after each (VCA)</text>
+
+<!-- Cut surface strip -->
+<text x="30" y="420" font-size="17" font-weight="bold" fill="#1E2B38">Look at the cut end after every slice</text>
+<circle cx="70" cy="490" r="32" fill="#F0EEE8" stroke="#8A7E6A" stroke-width="2"/>
+<text x="118" y="474" font-size="15" font-weight="bold" fill="#17706A">Keep slicing</text>
+<text x="118" y="496" font-size="14" fill="#55626F">cut end looks dry</text>
+<text x="118" y="516" font-size="14" fill="#55626F">and chalky</text>
+<circle cx="350" cy="490" r="32" fill="#F0EEE8" stroke="#8A7E6A" stroke-width="2"/>
+<ellipse cx="350" cy="490" rx="13" ry="9" fill="#B9989A"/>
+<text x="398" y="474" font-size="15" font-weight="bold" fill="#B4462E">Stop here</text>
+<text x="398" y="496" font-size="14" fill="#55626F">gray-to-pink oval (WSU)</text>
+<text x="398" y="516" font-size="14" fill="#55626F">or a shiny center (VCA)</text>
+<rect x="640" y="440" width="230" height="104" rx="10" fill="#EEF4F1"/>
+<text x="656" y="470" font-size="15" font-weight="bold" fill="#1E2B38">Nicked the quick?</text>
+<text x="656" y="494" font-size="14" fill="#55626F">Styptic powder or</text>
+<text x="656" y="514" font-size="14" fill="#55626F">cornstarch, then gentle</text>
+<text x="656" y="534" font-size="14" fill="#55626F">pressure (VCA, Chewy)</text>
+</g>
+</svg>

@@ -100,7 +100,7 @@ This list blends the categories used by the PDSA, Purdue and San Diego Humane So
 | Paws, ears, mouth, tail | Touch for one second, treat, release |
 | Collar grab | Touch the collar, treat; build up to holding it |
 | Brushing and towel drying | One stroke with a soft brush, treat; build up to [a calm first bath](/puppy-care/how-often-to-bathe-a-puppy/) in small steps |
-| Nail trims | Show the clippers, treat; touch a paw with them later |
+| Nail trims | Show the clippers, treat; touch a paw with them later, then follow a [step-by-step nail trim routine](/puppy-care/how-to-trim-puppy-nails/) |
 | Being lifted and gently held | Lift briefly, treat, put down |
 | Vet-style exam | Look in ears and mouth at home, with treats |
 
