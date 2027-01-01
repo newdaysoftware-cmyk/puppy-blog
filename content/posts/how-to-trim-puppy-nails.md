@@ -95,7 +95,7 @@ Any of these can work. The best tool is the one your puppy accepts and you can c
 | Scissor- or plier-style clippers | Small dogs and puppies (Chewy, Preventive Vet); the type VCA's behaviorists recommend | Can splinter a nail or reach the quick if used carelessly (Preventive Vet) |
 | Guillotine clippers | WSU's hospital calls them the easiest for dogs | VCA's behaviorists advise against them, so sources split |
 | Human nail clippers | Tiny puppy nails; quiet (Preventive Vet) | Too small once nails thicken |
-| Grinder (rotary tool) | Dark nails and gradual shortening; lower risk of hitting the quick (VCA, Preventive Vet) | Noise and vibration need their own training; long hair can tangle, skin can be burned if it slips, and the dust is irritating, so VCA suggests grinding outdoors |
+| Grinder (rotary tool) | Dark nails and gradual shortening; lower risk of hitting the quick (VCA, Preventive Vet) | Noise and vibration need their own training; long hair can tangle, skin can be burned if it slips, and the dust is irritating, so VCA suggests grinding outdoors. Our [nail grinder buying guide](/puppy-care/best-nail-grinder-for-puppies/) covers safe speeds and guards |
 | Scratch board | Very nervous dogs and upkeep between trims (Preventive Vet) | Won't fix overgrown nails, hard to train for back paws, overuse can irritate pads |
 
 Whatever you pick, keep **styptic powder** (or cornstarch as a backup) and plenty of small [training treats](/basic-commands/best-puppy-training-treats/) within reach before you start.
