@@ -12,7 +12,7 @@ faq:
   - q: What is the best release word for a puppy?
     a: Any short word you don't use in everyday chat. "Free," "release" and "all done" are popular choices. "Okay" works too, but because people say it constantly, it's easy to release your puppy by accident mid-conversation.
   - q: Should I teach sit-stay or down-stay first?
-    a: Either works, so start with whichever position your puppy already knows best. PetMD notes that a down is more anchored, which makes it a little easier for wriggly puppies to hold. Practice both once one is going well.
+    a: Either works, so start with whichever position your puppy already knows best. PetMD notes that a down is more anchored, which makes it a little easier for wriggly puppies to hold. Practice both once one is going well; if the down itself is shaky, our guide on [how to teach a puppy to lie down](/basic-commands/how-to-teach-a-puppy-to-lie-down/) covers it step by step.
   - q: Do I need to say "stay" at all?
     a: Not necessarily. Some trainers teach that every sit or down lasts until the release word, so no separate stay cue is needed. That is simpler for the puppy, but it only works if everyone in the house always remembers to release.
   - q: Can I use a toy instead of treats to teach stay?

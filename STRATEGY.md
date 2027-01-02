@@ -87,6 +87,8 @@ New domains get little traffic for the first 3 to 6 months. The fastest route is
 
 - 2027-01-01 (note, not a full review): SE Ranking credits still out (1 failed batch call), expected back around 2027-01-06. Nail-grinder buying guide published (puppy-care hub now 7; mix 4/10, so no guide is due until 12-25 leaves the window, around 1-05). Remaining priority-2 how-tos sit in hubs with 5+ posts or overlap existing pages, so when credits return, batch-check the null priority-1/2 items and promote the best 2 to 3 to priority 1. Monday 1-04 is a full review.
 
+- 2027-01-02 (note, not a full review): Lie-down guide published (basic-commands hub now 7), using saved demand data, so no SE Ranking call. A buying guide is due by the 1-05 run at the latest (baby gate, shampoo or large-breed food; none has demand data yet). Monday 1-04 is a full review; credits expected back ~1-06, then batch-check null priority-1/2 items first.
+
 ## Content mix decision (2026-11-28)
 
 Owner decision: about 70% how-to and 30% buying-decision guides (`type: buying-guide`). Reason: informational queries lose many clicks to AI answers, while purchase-decision queries keep more clicks and earn far more per visitor once affiliates are added. Buying guides never claim testing or ownership. See AGENT.md "Content mix".

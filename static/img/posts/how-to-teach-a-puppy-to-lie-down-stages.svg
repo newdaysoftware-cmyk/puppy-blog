@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" role="img" aria-label="Five stages of teaching a puppy to lie down">
+<rect width="900" height="640" fill="#fff"/>
+<text x="30" y="46" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="bold" fill="#1E2B38">Teaching down: five stages</text>
+<text x="30" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#55626F">Move on only when the current stage is easy. Go back a stage whenever your puppy struggles.</text>
+<rect x="30" y="100" width="840" height="86" rx="12" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<circle cx="76" cy="143" r="24" fill="#fff" stroke="#17706A" stroke-width="2"/>
+<text x="76" y="151" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#17706A" text-anchor="middle">1</text>
+<text x="120" y="138" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#1E2B38">Lure with a treat</text>
+<text x="120" y="164" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Nose to floor between the paws</text>
+<rect x="640" y="125" width="210" height="36" rx="18" fill="#DDEB55"/>
+<text x="745" y="149" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E2B38" text-anchor="middle">8–10 reps</text>
+<path d="M76 186 L76 200" stroke="#17706A" stroke-width="3"/>
+<rect x="30" y="200" width="840" height="86" rx="12" fill="#17706A" stroke="#17706A" stroke-width="2"/>
+<circle cx="76" cy="243" r="24" fill="#fff" stroke="#17706A" stroke-width="2"/>
+<text x="76" y="251" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#17706A" text-anchor="middle">2</text>
+<text x="120" y="238" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#fff">Empty hand</text>
+<text x="120" y="264" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#fff">Same motion, reward from other hand</text>
+<rect x="640" y="225" width="210" height="36" rx="18" fill="#DDEB55"/>
+<text x="745" y="249" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E2B38" text-anchor="middle">8–10 reps</text>
+<path d="M76 286 L76 300" stroke="#17706A" stroke-width="3"/>
+<rect x="30" y="300" width="840" height="86" rx="12" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<circle cx="76" cy="343" r="24" fill="#fff" stroke="#17706A" stroke-width="2"/>
+<text x="76" y="351" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#17706A" text-anchor="middle">3</text>
+<text x="120" y="338" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#1E2B38">Add the word</text>
+<text x="120" y="364" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">Say “down” once, then signal</text>
+<rect x="640" y="325" width="210" height="36" rx="18" fill="#DDEB55"/>
+<text x="745" y="349" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E2B38" text-anchor="middle">Many reps</text>
+<path d="M76 386 L76 400" stroke="#17706A" stroke-width="3"/>
+<rect x="30" y="400" width="840" height="86" rx="12" fill="#17706A" stroke="#17706A" stroke-width="2"/>
+<circle cx="76" cy="443" r="24" fill="#fff" stroke="#17706A" stroke-width="2"/>
+<text x="76" y="451" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#17706A" text-anchor="middle">4</text>
+<text x="120" y="438" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#fff">Shrink the signal</text>
+<text x="120" y="464" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#fff">Kneeling sweep, then from the waist</text>
+<rect x="640" y="425" width="210" height="36" rx="18" fill="#DDEB55"/>
+<text x="745" y="449" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E2B38" text-anchor="middle">Over sessions</text>
+<path d="M76 486 L76 500" stroke="#17706A" stroke-width="3"/>
+<rect x="30" y="500" width="840" height="86" rx="12" fill="#EEF4F1" stroke="#17706A" stroke-width="2"/>
+<circle cx="76" cy="543" r="24" fill="#fff" stroke="#17706A" stroke-width="2"/>
+<text x="76" y="551" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#17706A" text-anchor="middle">5</text>
+<text x="120" y="538" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#1E2B38">Time, distance, distractions</text>
+<text x="120" y="564" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1E2B38">One at a time, in new places</text>
+<rect x="640" y="525" width="210" height="36" rx="18" fill="#DDEB55"/>
+<text x="745" y="549" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E2B38" text-anchor="middle">After 90–95% success</text>
+<text x="30" y="622" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55626F">Rep counts and the 90–95% mark: Maddie's Fund. Reward while your puppy is still lying down.</text>
+</svg>

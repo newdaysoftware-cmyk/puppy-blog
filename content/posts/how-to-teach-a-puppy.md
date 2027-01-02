@@ -129,7 +129,7 @@ The AKC also describes capturing: wait for your puppy to sit on their own, mark 
 3. Mark and reward the moment the elbows touch the floor.
 4. Fade to an empty hand, then add "down."
 
-If your puppy pops up instead, the AKC suggests capturing in a small, boring room such as a bathroom, where lying down is the most interesting thing to do. Pick one word for this cue and use "off" for getting off furniture, so the two never get mixed up.
+For capturing, teaching from a stand and fixes for a puppy who won't go down, see our full guide on [how to teach a puppy to lie down](/basic-commands/how-to-teach-a-puppy-to-lie-down/). If your puppy pops up instead, the AKC suggests capturing in a small, boring room such as a bathroom, where lying down is the most interesting thing to do. Pick one word for this cue and use "off" for getting off furniture, so the two never get mixed up.
 
 ### Come
 
